@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="site-version" content="2026-12-07-urdu">
+<meta name="site-version" content="2026-12-07-nav-icons">
 <!--HEAD-->
 <title>ٹیکسٹائل اور مینوفیکچرنگ ERP پاکستان | Bhulan ERP</title>
 <meta name="description" content="شفٹ کی بائیو میٹرک حاضری، پے رول، خام مال، تیار مال اور ہر پروڈکشن لائن کی لاگت، پاکستان کی ٹیکسٹائل ملز اور فیکٹریوں کے لیے۔">
@@ -388,11 +388,15 @@ footer a{color:#A9BAC0;text-decoration:none;display:block;padding:4px 0}footer a
 .strip .wrap{gap:10px 20px;padding:18px max(4vw,16px)}.strip a{font-size:13.5px}
 .head h2{max-width:22ch;margin-inline:inherit}.head.c h2{margin-inline:auto}
 @media(max-width:600px){.band{padding:36px 16px}.head{margin-bottom:22px}.head p{font-size:16px}h2{font-size:28px}.apps{gap:6px}.hsub{margin-top:28px}}
-.lang{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-inline-end:8px;white-space:nowrap}.lang:hover{border-color:var(--acc);color:var(--acc)}
+.lang{font-weight:700;font-size:15px;text-decoration:none;color:var(--ink);padding:8px 12px;border:1px solid var(--line);border-radius:10px;margin-inline-end:8px;margin-inline-start:12px;white-space:nowrap}.lang:hover{border-color:var(--acc);color:var(--acc)}
 .demo-n{margin-inline-end:8px}
 .btn.o{background:transparent;color:#fff;border-color:#3EC4A0}.btn.o:hover{background:#ffffff14}
 a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);border-color:transparent}a.cbox b{color:var(--acc)}a.cbox:hover{border-color:var(--acc)}
-@media(max-width:1100px){.demo-n{display:none}}
+.links a{display:inline-flex;align-items:center;gap:6px}.links a .ic{width:17px;height:17px;stroke-width:1.9}
+.links a.mo{display:none}
+.menu{flex:none}.mark{min-width:0}@media(max-width:600px){.lang{padding:6px 10px;font-size:14px}.top .wrap{gap:10px}}
+.links{min-width:0}
+@media(max-width:1340px){.demo-n{display:none}.links{display:none}.links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}.links.open a.mo{display:flex}.links.open a{display:flex;gap:10px;padding:12px 8px}.menu{display:grid;place-items:center;margin-left:0;margin-right:0}.top .wrap{justify-content:space-between}.lang{margin-inline-start:auto}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap">
 <style>
@@ -465,12 +469,14 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
 <symbol id="i-batt" viewBox="0 0 24 24"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2M6 10v4M10 10v4M14 10v4"/></symbol>
 <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></symbol>
 <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16h.01"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
 <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
 </defs></svg>
 
 <header class="top"><div class="wrap">
   <a class="mark" href="/ur/#top" aria-label="Bhulan ERP ہوم"><img class="lg-l" src="/logo.png" alt="Bhulan ERP لوگو" width="115" height="28"><img class="lg-d" src="/logo-light.png" alt="Bhulan ERP لوگو" width="115" height="28"><span>Bhulan <em>ERP</em></span></a>
-  <nav class="links" id="links" aria-label="مینو"><a href="/ur/#solutions">سلوشنز</a><a href="/ur/#industries">انڈسٹریز</a><a href="/ur/#mobile">موبائل ایپ</a><a href="/ur/#attendance">حاضری</a><a href="/ur/#home-auto">Bhulan Home</a><a href="/ur/#faq">سوالات</a><a href="/ur/#contact">رابطہ</a></nav>
+  <nav class="links" id="links" aria-label="مینو"><a href="/ur/#solutions"><svg class="ic"><use href="#i-box"/></svg>سلوشنز</a><a href="/ur/#industries"><svg class="ic"><use href="#i-factory"/></svg>انڈسٹریز</a><a href="/ur/#mobile"><svg class="ic"><use href="#i-phone"/></svg>موبائل ایپ</a><a class="mo" href="/ur/#attendance"><svg class="ic"><use href="#i-finger"/></svg>حاضری</a><a href="/ur/#home-auto"><svg class="ic"><use href="#i-home"/></svg>Bhulan Home</a><a class="mo" href="/ur/#faq"><svg class="ic"><use href="#i-chat"/></svg>سوالات</a><a href="/ur/#contact"><svg class="ic"><use href="#i-mail"/></svg>رابطہ</a></nav>
   <a class="lang" href="/manufacturing-erp/" hreflang="en" lang="en">English</a>
   <a class="btn s sm demo-n" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">لائیو ڈیمو</a>
   <a class="btn p sm" href="/ur/#contact">ہم سے بات کریں</a>
@@ -655,7 +661,7 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
 <footer class="band"><div class="wrap">
   <div class="fgrid">
     <div><a class="mark" href="/ur/#top"><img src="/logo-light.png" alt=""><span>Bhulan <em>ERP</em></span></a><p style="margin-top:14px;max-width:32ch">عملہ، آپریشنز اور پیسہ، ایک پلیٹ فارم پر۔ پاکستان کے لیے بنا۔</p></div>
-    <div><h4>پلیٹ فارم</h4><a href="/ur/#solutions">سلوشنز</a><a href="/ur/#mobile">موبائل ایپ</a><a href="/ur/#pakistan">پاکستان کے لیے بنا</a></div>
+    <div><h4>پلیٹ فارم</h4><a href="/ur/#solutions">سلوشنز</a><a href="/ur/#mobile">موبائل ایپ</a><a href="/ur/#attendance">حاضری</a><a href="/ur/#pakistan">پاکستان کے لیے بنا</a></div>
     <div><h4>انڈسٹریز</h4><a href="/ur/poultry-farm-software/">پولٹری فارمز</a><a href="/ur/school-management-system/">اسکول</a><a href="/ur/construction-software/">کنسٹرکشن</a><a href="/ur/#industries">تمام انڈسٹریز</a></div>
     <div><h4>پراڈکٹس</h4><a href="/ur/#top">Bhulan ERP</a><a href="/ur/#home-auto">Bhulan Home</a></div>
     <div><h4>رابطہ</h4><a href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">لائیو ڈیمو</a><a href="/ur/#contact">ڈیمو بُک کریں</a><a href="mailto:hello@bhulanerp.com">hello@bhulanerp.com</a><a href="/ur/#faq">سوالات</a></div>
