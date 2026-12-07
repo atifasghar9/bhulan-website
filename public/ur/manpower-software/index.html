@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="site-version" content="2026-12-07-nav-icons">
+<meta name="site-version" content="2026-12-07-nav-fit">
 <!--HEAD-->
 <title>مین پاور اور فیسلٹیز مینجمنٹ سافٹ ویئر پاکستان | Bhulan ERP</title>
 <meta name="description" content="کلائنٹ سائٹس پر گارڈز، صفائی اور مینٹیننس کا عملہ: QR یا فون چیک اِن، ہر کلائنٹ کے گھنٹے، انوائس اور EOBI کے ساتھ پے رول۔">
@@ -395,8 +395,32 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
 .links a{display:inline-flex;align-items:center;gap:6px}.links a .ic{width:17px;height:17px;stroke-width:1.9}
 .links a.mo{display:none}
 .menu{flex:none}.mark{min-width:0}@media(max-width:600px){.lang{padding:6px 10px;font-size:14px}.top .wrap{gap:10px}}
-.links{min-width:0}
-@media(max-width:1340px){.demo-n{display:none}.links{display:none}.links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}.links.open a.mo{display:flex}.links.open a{display:flex;gap:10px;padding:12px 8px}.menu{display:grid;place-items:center;margin-left:0;margin-right:0}.top .wrap{justify-content:space-between}.lang{margin-inline-start:auto}}
+.links{min-width:0;justify-content:safe center;margin-inline-start:24px}
+@media(max-width:1100px){.demo-n{display:none}.links{display:none}.links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}.links.open a.mo{display:flex}.links.open a{display:flex;gap:10px;padding:12px 8px}.menu{display:grid;place-items:center;margin-left:0;margin-right:0}.top .wrap{justify-content:space-between}.lang{margin-inline-start:auto}}
+.top.tight .demo-n{display:none}.top.tight .links{display:none}.top.tight .links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}.top.tight .links.open a.mo{display:flex}.top.tight .links.open a{display:flex;gap:10px;padding:12px 8px}.top.tight .menu{display:grid;place-items:center;margin-left:0;margin-right:0}.top.tight .wrap{justify-content:space-between}.top.tight .lang{margin-inline-start:auto}
+.top.snug .demo-n{display:none}
+/* swimming Indus dolphin */
+.swim{position:absolute;left:0;right:0;bottom:34px;height:230px;overflow:hidden;pointer-events:none;z-index:0;direction:ltr;display:none}
+.sw-m{position:absolute;bottom:0;left:0;width:150px;height:230px}
+.sw-d{position:absolute;left:0;bottom:-22px;width:150px;transform-origin:55% 60%}
+.sw-d img{width:150px;height:auto;display:block}
+.rp{position:absolute;bottom:-9px;width:96px;height:18px;border:2px solid #3EC4A0;border-radius:50%;opacity:0}
+.rp.r1{left:10px}.rp.r2{left:60px}
+@media(prefers-reduced-motion:no-preference){
+.swim{display:block}
+.sw-m{animation:swimx 20s linear infinite}
+.sw-d{animation:leap 20s ease-in-out infinite}
+.rp.r1{animation:rip1 20s ease-out infinite}.rp.r2{animation:rip2 20s ease-out infinite}
+@keyframes swimx{from{transform:translateX(-220px)}to{transform:translateX(calc(100vw + 80px))}}
+@keyframes leap{0%{transform:translateY(0) rotate(0)}7%{transform:translateY(-12px) rotate(-4deg)}14%{transform:translateY(4px) rotate(3deg)}21%{transform:translateY(-14px) rotate(-4deg)}28%{transform:translateY(2px) rotate(3deg)}35%{transform:translateY(8px) rotate(7deg)}
+41%{transform:translateY(-80px) rotate(-24deg)}45%{transform:translateY(-118px) rotate(-4deg)}49%{transform:translateY(-92px) rotate(20deg)}53%{transform:translateY(24px) rotate(22deg)}58%{transform:translateY(0) rotate(0)}
+65%{transform:translateY(-12px) rotate(-4deg)}72%{transform:translateY(4px) rotate(3deg)}79%{transform:translateY(-14px) rotate(-4deg)}86%{transform:translateY(2px) rotate(3deg)}93%{transform:translateY(-8px) rotate(-2deg)}100%{transform:translateY(0) rotate(0)}}
+@keyframes rip1{0%,37%{opacity:0;transform:scale(.3)}39%{opacity:.9;transform:scale(.6)}47%{opacity:0;transform:scale(1.8)}100%{opacity:0}}
+@keyframes rip2{0%,51%{opacity:0;transform:scale(.3)}53%{opacity:.9;transform:scale(.6)}62%{opacity:0;transform:scale(2)}100%{opacity:0}}
+.top .mark img{animation:bob 1.3s .5s ease-in-out 2}
+.top .mark:hover img{animation:bob .9s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:none}30%{transform:translateY(-3px) rotate(-7deg)}65%{transform:translateY(1px) rotate(5deg)}}
+}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap">
 <style>
@@ -485,7 +509,7 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
 
 <div id="home-view">
 <main id="top">
-<section class="band hero"><div class="waves" aria-hidden="true"><svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 50 Q180 20 360 50 T720 50 T1080 50 T1440 50 T1800 50 T2160 50 T2520 50 T2880 50 V90 H0Z" fill="#047567" opacity=".18"/></svg><svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 62 Q240 36 480 62 T960 62 T1440 62 T1920 62 T2400 62 T2880 62 V90 H0Z" fill="#3EC4A0" opacity=".2"/></svg></div><div class="wrap">
+<section class="band hero"><div class="waves" aria-hidden="true"><svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 50 Q180 20 360 50 T720 50 T1080 50 T1440 50 T1800 50 T2160 50 T2520 50 T2880 50 V90 H0Z" fill="#047567" opacity=".18"/></svg><svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 62 Q240 36 480 62 T960 62 T1440 62 T1920 62 T2400 62 T2880 62 V90 H0Z" fill="#3EC4A0" opacity=".2"/></svg></div><div class="swim" aria-hidden="true"><div class="sw-m"><div class="sw-d"><img src="/dolphin.png" alt="" width="150" height="36"></div><i class="rp r1"></i><i class="rp r2"></i></div></div><div class="wrap">
   <div>
     <span class="badge"><b>پاکستان</b> فارمز، اسکولوں، دکانوں اور فیکٹریوں کے لیے</span>
     <h1>اپنا پورا کاروبار چلائیں <em>ایک ہی پلیٹ فارم پر۔<svg class="scrib" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C60 4 120 4 170 10 S260 16 296 6"/></svg></em></h1>
@@ -785,6 +809,12 @@ if(!still&&'IntersectionObserver' in window){document.documentElement.classList.
  if('IntersectionObserver' in window){const so=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){run(x.target);so.unobserve(x.target)}}),{threshold:.6});nums.forEach(b=>so.observe(b))}}
 // industry chips follow scroll
 if('IntersectionObserver' in window){const chips=[...document.querySelectorAll('#inav a')];const so2=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){chips.forEach(c=>c.classList.toggle('on',c.getAttribute('href')==='/ur/#'+x.target.id))}}),{rootMargin:'-45% 0px -50% 0px'});document.querySelectorAll('.isec').forEach(s=>so2.observe(s))}
+// collapse the menu when it does not fit (any font, zoom or screen width)
+{const top=document.querySelector('.top'),L=$('links');
+ const fit=()=>{if(L.classList.contains('open'))return;top.classList.remove('snug','tight');
+  const over=()=>L.scrollWidth>L.clientWidth+1||L.getBoundingClientRect().left<document.querySelector('.top .mark').getBoundingClientRect().right+16&&document.dir!=='rtl'||document.dir==='rtl'&&L.getBoundingClientRect().right>document.querySelector('.top .mark').getBoundingClientRect().left-16;
+  if(over()){top.classList.add('snug');if(over())top.classList.add('tight')}};
+ fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);addEventListener('load',fit)}
 $('menu').addEventListener('click',()=>{const o=$('links').classList.toggle('open');$('menu').setAttribute('aria-expanded',o)});
 
 const f=$('f'),err=$('err'),done=$('done'),out=$('out'),TO='hello@bhulanerp.com';
