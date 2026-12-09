@@ -236,41 +236,17 @@ UR = {
 'Try the live demo now': 'ابھی لائیو ڈیمو آزمائیں',
 'Email us': 'ای میل کریں',
 'WhatsApp': 'واٹس ایپ',
-'We reply within two working days.': 'ہم دو کاروباری دنوں میں جواب دیتے ہیں۔',
+
 'Your name': 'آپ کا نام',
-
-
 
 '1 to 25': '1 سے 25',
 '26 to 100': '26 سے 100',
 '101 to 300': '101 سے 300',
 
-
-
-
-
-
-
-
-
-
 'Send': 'بھیجیں',
 'We only use your details to reply to you. We never sell or share them.': 'آپ کی معلومات صرف جواب دینے کے لیے استعمال ہوتی ہیں۔ ہم انہیں کبھی بیچتے یا کسی کو نہیں دیتے۔',
 
-
-
-
-
-
-
-
-
-
-
-
 'Other': 'دیگر',
-
-
 
 'Biometric devices': 'بائیو میٹرک مشینیں',
 # footer
@@ -447,7 +423,7 @@ UR = {
 "What's your WhatsApp number?": 'آپ کا واٹس ایپ نمبر کیا ہے؟',
 'We will message you there to set up your demo.': 'ہم ڈیمو طے کرنے کے لیے آپ کو وہیں پیغام بھیجیں گے۔',
 'WhatsApp number': 'واٹس ایپ نمبر',
-'Ahmed Khan': 'احمد خان',
+'Muhammad Atif Iqbal': 'محمد عاطف اقبال',
 'Send on WhatsApp': 'واٹس ایپ پر بھیجیں',
 'Thank you': 'شکریہ',
 'WhatsApp has opened with your message. Press send there and we will reply soon.': 'واٹس ایپ آپ کے پیغام کے ساتھ کھل گیا ہے۔ وہاں سینڈ دبائیں، ہم جلد جواب دیں گے۔',
