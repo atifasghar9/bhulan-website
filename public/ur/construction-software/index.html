@@ -230,20 +230,48 @@ table{width:100%;border-collapse:collapse}
 .join ul{list-style:none;padding:0;margin:24px 0}.join li{display:flex;gap:10px;padding:6px 0}
 .cbox{border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:8px}
 .cbox small{color:var(--soft);display:block}.cbox b{font-size:16px}
-form{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;box-shadow:0 20px 50px -34px #0B203345}
-.f{display:grid;gap:6px}.f.w,fieldset,.small,#err,#done{grid-column:1/-1}
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:clamp(20px,3vw,32px);box-shadow:0 24px 60px -34px #0B203355}
+.f{display:grid;gap:6px;margin-top:14px}
 label,.lgd{font-weight:600;font-size:14px}
-input,select,textarea{font:16px Inter,sans-serif;width:100%;min-height:46px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
-textarea{min-height:96px;resize:vertical}
-fieldset{border:0;padding:0;margin:0}
-.checks{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
-.checks label{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:8px;padding:8px 12px;min-height:44px;font-weight:500;cursor:pointer}
-.checks input{width:18px;height:18px;min-height:0;accent-color:#047567}
-.req{color:var(--acc)}
+input,select,textarea{font:16px Inter,sans-serif;width:100%;min-height:48px;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink)}
+input:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
 .small{font-size:13px;color:var(--soft)}
-#err{color:#C2502B;font-weight:600}
-#done{display:none;background:var(--mint);border-radius:12px;padding:16px}
-#done pre{white-space:pre-wrap;font:14px/1.5 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;max-height:220px;overflow:auto}
+#err{color:#C2502B;font-weight:600;min-height:0;margin-top:8px}#err:empty{display:none}
+.qtop{display:flex;align-items:center;justify-content:center;gap:8px;font:700 11px Inter,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--soft)}
+.qbar{margin:16px auto 0;max-width:360px;text-align:center}
+.qbar span{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.qtrack{height:6px;border-radius:9px;background:var(--line);margin-top:8px;overflow:hidden}
+.qtrack i{display:block;height:100%;width:33.4%;border-radius:9px;background:linear-gradient(90deg,#047567,#3EC4A0);transition:width .5s cubic-bezier(.2,.8,.2,1)}
+.qlist{list-style:none;padding:0;margin:18px 0 0;display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.qlist li{display:flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:99px;padding:5px 12px 5px 6px;font-size:13px;color:var(--soft);transition:all .3s}
+.qlist b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:var(--line);color:var(--ink);font-size:11px}
+.qlist em{font-style:normal;font-weight:600;color:var(--ink)}.qlist em:empty{display:none}.qlist li.ok span{display:none}
+.qlist li.cur{border-color:var(--acc);color:var(--ink);box-shadow:0 0 0 3px light-dark(#04756718,#3EC4A022)}
+.qlist li.cur b{background:var(--btn);color:var(--btnt)}
+.qlist li.ok{cursor:pointer;background:var(--mint);border-color:transparent}.qlist li.ok b{background:#16A34A;color:#fff;font-size:0}
+.qlist li.ok b::after{content:"";width:5px;height:9px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+.qview{position:relative;margin-top:18px;min-height:250px}
+.q{display:none;text-align:center;max-width:520px;margin:0 auto}
+.q.on{display:block;animation:qin .45s cubic-bezier(.2,.8,.2,1) both}.q.on.bk{animation-name:qinb}
+@keyframes qin{from{opacity:0;transform:translateX(40px)}}@keyframes qinb{from{opacity:0;transform:translateX(-40px)}}
+html[dir=rtl] .q.on{animation-name:qinb}html[dir=rtl] .q.on.bk{animation-name:qin}
+.q h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:4px}
+.q .f{text-align:start}
+.qchips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:18px}
+.qchips button{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:10px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 15px Inter,sans-serif;cursor:pointer;box-shadow:0 4px 12px -8px #0B203340;transition:transform .15s,border-color .15s,background .15s,color .15s}
+.qchips button:hover{transform:translateY(-2px);border-color:var(--acc)}
+.qchips button .ic{stroke:var(--acc);width:20px;height:20px}
+.qchips button.sel{background:var(--btn);color:var(--btnt);border-color:transparent;transform:scale(1.04)}.qchips button.sel .ic{stroke:currentColor}
+.qsend{width:100%;color:#fff!important;margin-top:18px;background:#1FA855!important}.qsend:hover{background:#178f47!important}.qsend .ic{stroke:#fff}
+.qok{width:64px;height:64px;border-radius:50%;background:#16A34A;color:#fff;display:grid;place-items:center;margin:6px auto 12px;animation:pop .5s cubic-bezier(.3,1.6,.5,1) both}.qok .ic{width:30px;height:30px;stroke:#fff;stroke-width:3}
+@keyframes pop{from{transform:scale(0)}}
+#done .row{justify-content:center;margin-top:16px}
+.qfoot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:14px;border-top:1px solid var(--line)}
+.qfoot .small:only-child,.qback[hidden]+.small{margin-inline-start:auto}
+.qback{background:none;border:0;color:var(--soft);font:600 14px Inter,sans-serif;cursor:pointer;min-height:44px;padding:0 4px}.qback:hover{color:var(--ink)}
+.qf>.small:last-child{margin-top:8px;text-align:center}
+@media(max-width:600px){.qlist li:not(.cur) span{display:none}.qlist li:not(.cur){padding-right:6px}.qchips{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.qchips button{justify-content:flex-start;text-align:start;font-size:14px;padding:10px 12px}.qview{min-height:0}}
+@media(prefers-reduced-motion:reduce){.q.on,.qok{animation:none}.qtrack i{transition:none}}
 .row{display:flex;gap:10px;flex-wrap:wrap}
 .faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px}
 details{border-bottom:1px solid var(--line)}
@@ -285,7 +313,7 @@ footer a{color:#A9BAC0;text-decoration:none;display:block;padding:4px 0}footer a
 @media(max-width:1100px){.ilist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:960px){.faq{grid-template-columns:minmax(0,1fr)}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.stats div:nth-child(3){border-left:0}.stats div:nth-child(n+3){border-top:1px solid #22394C}.isec .wrap{grid-template-columns:minmax(0,1fr)}.isec.r .wrap{grid-template-columns:minmax(0,1fr)}.isec.r .wrap>div:first-child{order:0}.links{display:none}.links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 16px}.menu{display:grid;place-items:center}.top .btn{display:none}
 .hero .wrap,.feat,.ihero,.homec,.join,.tracks{grid-template-columns:minmax(0,1fr)}.feat.r>div:first-child{order:0}.sol,.wgrid,.steps{grid-template-columns:minmax(0,1fr)}.fgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.app{grid-template-columns:minmax(0,1fr)}.side{display:none}.phones{justify-content:flex-start}}
-@media(max-width:600px){.ilist{grid-template-columns:minmax(0,1fr)}.hw{margin-right:0}.igrid,.applist,.uae,.hgrid,form{grid-template-columns:minmax(0,1fr)}.k{grid-template-columns:repeat(2,minmax(0,1fr))}.g2{grid-template-columns:minmax(0,1fr)}.stage .phone{display:none}.stage{padding-bottom:0}.mark span{font-size:19px}}
+@media(max-width:600px){.ilist{grid-template-columns:minmax(0,1fr)}.hw{margin-right:0}.igrid,.applist,.uae,.hgrid{grid-template-columns:minmax(0,1fr)}.k{grid-template-columns:repeat(2,minmax(0,1fr))}.g2{grid-template-columns:minmax(0,1fr)}.stage .phone{display:none}.stage{padding-bottom:0}.mark span{font-size:19px}}
 .hero{position:relative;overflow:hidden;background:radial-gradient(700px 380px at 85% 10%,var(--mint),transparent 70%),radial-gradient(500px 300px at 5% 100%,var(--mint),transparent 70%)}
 .hero .wrap{position:relative;z-index:1}
 .waves{position:absolute;left:0;right:0;bottom:0;height:90px;z-index:0;pointer-events:none;opacity:.55}
@@ -659,26 +687,24 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
     <a class="cbox demo-c" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener"><small>انتظار کی ضرورت نہیں</small><b>ابھی لائیو ڈیمو آزمائیں</b></a><div class="cbox"><small>ای میل کریں</small><b>hello@bhulanerp.com</b></div><div class="cbox" id="wabox" hidden><small>واٹس ایپ</small><b><a id="walink" target="_blank" rel="noopener"></a></b></div>
     <p class="small" style="margin-top:12px">ہم دو کاروباری دنوں میں جواب دیتے ہیں۔</p>
   </div>
-  <form id="f" novalidate>
-    <div class="f"><label for="name">آپ کا نام <span class="req">*</span></label><input id="name" autocomplete="name"></div>
-    <div class="f"><label for="role">عہدہ</label><input id="role" autocomplete="organization-title"></div>
-    <div class="f"><label for="co">کمپنی یا اسکول <span class="req">*</span></label><input id="co" autocomplete="organization"></div>
-    <div class="f"><label for="indsel">انڈسٹری <span class="req">*</span></label><select id="indsel"></select></div>
-    <div class="f"><label for="size">ملازمین</label><select id="size"><option>1 سے 25</option><option>26 سے 100</option><option>101 سے 300</option><option>301 سے 1,000</option><option>1,000 سے زیادہ</option></select></div>
-    <div class="f"><label for="where">شہر</label><select id="where"><option>لاہور</option><option>کراچی</option><option>اسلام آباد</option><option>راولپنڈی</option><option>فیصل آباد</option><option>ملتان</option><option>گوجرانوالہ</option><option>سیالکوٹ</option><option>پشاور</option><option>کوئٹہ</option><option>حیدرآباد</option><option>کوئی اور شہر</option></select></div>
-    <div class="f"><label for="email">ای میل <span class="req">*</span></label><input id="email" type="email" autocomplete="email"></div>
-    <div class="f"><label for="phone">فون یا واٹس ایپ</label><input id="phone" type="tel" autocomplete="tel"></div>
-    <fieldset><span class="lgd">آپ کیا مینیج کرنا چاہتے ہیں؟</span><div class="checks" id="needs"></div></fieldset>
-    <div class="f w"><label for="msg">پیغام</label><textarea id="msg" placeholder="مثال کے طور پر: ہمارے 3 برائلر فارم ہیں اور سارا کام Excel میں ہوتا ہے۔"></textarea></div>
-    <p id="err" role="alert"></p>
-    <div class="f w"><button class="btn g" type="submit">بھیجیں</button></div>
-    <p class="small">آپ کی معلومات صرف جواب دینے کے لیے استعمال ہوتی ہیں۔ ہم انہیں کبھی بیچتے یا کسی کو نہیں دیتے۔</p>
-    <div id="done" role="status" tabindex="-1">
-      <b>تقریباً مکمل: آپ کی درخواست لکھ دی گئی ہے مگر ابھی بھیجی نہیں گئی۔</b>
-      <p style="margin-top:6px">اسے اپنی ای میل ایپ میں کھول کر hello@bhulanerp.com پر بھیج دیں۔ اگر نہ کھلے تو متن کاپی کر کے خود ای میل کر دیں۔</p>
-      <pre id="out"></pre>
-      <div class="row"><a class="btn p" id="mail" href="/ur/#">ای میل ایپ میں کھولیں</a><button class="btn s" type="button" id="copy">متن کاپی کریں</button></div>
+  <form id="f" class="qf" novalidate>
+    <div class="qtop"><img src="/favicon.svg" alt="" width="22" height="22"><span>ایک وقت میں ایک سوال</span></div>
+    <div class="qbar"><span id="qstep">مرحلہ 1 از 3</span><div class="qtrack"><i id="qfill"></i></div></div>
+    <ol class="qlist" id="qlist"><li data-q="1"><b>1</b><span>آپ کو کیا چاہیے؟</span><em></em></li><li data-q="2"><b>2</b><span>آپ کی ٹیم کتنی بڑی ہے؟</span><em></em></li><li data-q="3"><b>3</b><span>آپ کا واٹس ایپ نمبر</span><em></em></li></ol>
+    <div class="qview">
+      <div class="q on" data-q="1"><h3>آپ کو کیا چاہیے؟</h3><p class="small">اپنے کاروبار کی قسم پر ٹیپ کریں۔</p><div class="qchips" id="qind"></div></div>
+      <div class="q" data-q="2"><h3>آپ کے پاس کتنے لوگ کام کرتے ہیں؟</h3><p class="small">اندازاً تعداد کافی ہے۔</p><div class="qchips" id="qsize"></div></div>
+      <div class="q" data-q="3"><h3>آپ کا واٹس ایپ نمبر کیا ہے؟</h3><p class="small">ہم ڈیمو طے کرنے کے لیے آپ کو وہیں پیغام بھیجیں گے۔</p>
+        <div class="f"><label for="name">آپ کا نام</label><input id="name" autocomplete="name" placeholder="احمد خان"></div>
+        <div class="f"><label for="phone">واٹس ایپ نمبر</label><input id="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="0300 1234567"></div>
+        <button class="btn g qsend" type="submit" id="qgo"><svg class="ic"><use href="#i-chat"/></svg><span id="qgot">واٹس ایپ پر بھیجیں</span></button>
+      </div>
+      <div class="q" data-q="4" id="done" role="status" tabindex="-1"><div class="qok"><svg class="ic"><use href="#i-tick"/></svg></div><h3>شکریہ</h3><p id="qdone">واٹس ایپ آپ کے پیغام کے ساتھ کھل گیا ہے۔ وہاں سینڈ دبائیں، ہم جلد جواب دیں گے۔</p>
+        <div class="row"><a class="btn s" id="qagain" href="/ur/#" target="_blank" rel="noopener">واٹس ایپ دوبارہ کھولیں</a><a class="btn s" id="mail" href="/ur/#">اس کے بجائے ای میل کریں</a></div></div>
     </div>
+    <p id="err" role="alert"></p>
+    <div class="qfoot"><button class="qback" type="button" id="qback" hidden>واپس</button><span class="small">ای میل بہتر ہے؟ <a id="qmail" href="mailto:hello@bhulanerp.com">hello@bhulanerp.com</a></span></div>
+    <p class="small">آپ کی معلومات صرف جواب دینے کے لیے استعمال ہوتی ہیں۔ ہم انہیں کبھی بیچتے یا کسی کو نہیں دیتے۔</p>
   </form>
 </div></section>
 </main>
@@ -785,17 +811,15 @@ const faqs=[['شروعات کیسے کروں؟','رابطہ فارم پُر کر
 ['کیا یہ پاکستانی قوانین کے مطابق ہے؟','جی ہاں: تنخواہوں پر FBR انکم ٹیکس، EOBI اور صوبائی سوشل سیکیورٹی، کم از کم اجرت، گریجویٹی، سیلز ٹیکس انوائس اور CNIC کی یاد دہانی، سب روپوں میں۔'],['کیا آپ پورے پاکستان میں کام کرتے ہیں؟','جی ہاں۔ Bhulan آن لائن چلتا ہے، اس لیے لاہور، کراچی، اسلام آباد اور ہر شہر میں ویب اور فون پر کام کرتا ہے۔']];
 $('faqs').innerHTML=[0,1].map(c=>`<div>${faqs.filter((_,i)=>i%2===c).map(q=>`<details><summary>${q[0]}</summary><p>${q[1]}</p></details>`).join('')}</div>`).join('');
 
-$('indsel').innerHTML='<option value="">منتخب کریں</option>'+inds.map(d=>`<option>${d.n}</option>`).join('')+'<option>دیگر</option>';
-$('needs').innerHTML=['HR اور پے رول','حاضری','انوینٹری','خریداری','سیلز اور انوائسنگ','فنانس','پولٹری فارم','اسکول مینجمنٹ','دکان اسکینر','موبائل ایپ','بائیو میٹرک مشینیں','Bhulan Home'].map(t=>`<label><input type="checkbox" value="${t}">${t}</label>`).join('');
 $('yr').textContent=new Date().getFullYear();
 
 const route=()=>{const h=location.hash.slice(1)||(document.documentElement.dataset.ind?'ind-'+document.documentElement.dataset.ind:''),d=inds.find(x=>'ind-'+x.k===h);
-  if(d){$('indpage').innerHTML=ipage(d);document.body.classList.add('ip');window.scrollTo(0,0)}
+  if(d){try{sessionStorage.setItem('bind',d.k)}catch(_){}$('indpage').innerHTML=ipage(d);document.body.classList.add('ip');window.scrollTo(0,0)}
   else{const was=document.body.classList.contains('ip');document.body.classList.remove('ip');if(was&&h){const t=$(h);if(t)t.scrollIntoView()}}
   $('links').classList.remove('open');$('menu').setAttribute('aria-expanded','false')};
 addEventListener('hashchange',route);route();
 // WhatsApp: put the number here in international form, e.g. '923001234567'. Empty = hidden.
-const WA='';
+const WA='923007491298';
 if(WA){const u='https://wa.me/'+WA;const l=$('walink');l.href=u;l.textContent='+'+WA.replace(/^92(\d{3})(\d+)/,'92 $1 $2');$('wabox').hidden=false;document.querySelectorAll('.wa-btn').forEach(b=>{b.href=u;b.target='_blank';b.hidden=false})}
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 // hero phone cycles screens
@@ -821,18 +845,37 @@ if('IntersectionObserver' in window){const chips=[...document.querySelectorAll('
  fit();addEventListener('resize',fit);if(document.fonts)document.fonts.ready.then(fit);addEventListener('load',fit)}
 $('menu').addEventListener('click',()=>{const o=$('links').classList.toggle('open');$('menu').setAttribute('aria-expanded',o)});
 
-const f=$('f'),err=$('err'),done=$('done'),out=$('out'),TO='hello@bhulanerp.com';
+// contact: one question at a time, then WhatsApp (email if WA is empty)
+const f=$('f'),err=$('err'),TO='hello@bhulanerp.com',ans={};let cur=1;
+const SZ=['1 سے 25','26 سے 100','101 سے 300','300 سے زیادہ'];
+const chips=(el,list,key)=>{el.innerHTML=list.map(x=>`<button type="button" data-v="${x[0]}">${x[1]?I(x[1]):''}<span>${x[2]||x[0]}</span></button>`).join('');
+  el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.querySelectorAll('button').forEach(x=>x.classList.toggle('sel',x===b));ans[key]=b.dataset.v;ans[key+'t']=b.querySelector('span').textContent;setTimeout(()=>go(cur+1),still?0:260)})};
+chips($('qind'),inds.map(d=>[d.k,d.ic,d.n]).concat([['other','dots','دیگر']]),'ind');
+chips($('qsize'),SZ.map(s=>[s,'people']),'size');
+const go=(n,back)=>{err.textContent='';cur=n;
+  f.querySelectorAll('.q').forEach(q=>{const on=+q.dataset.q===n;q.classList.toggle('on',on);q.classList.toggle('bk',on&&!!back)});
+  $('qfill').style.width=(n>3?100:n*33.4)+'%';
+  $('qstep').textContent=n>3?'مکمل':'مرحلہ '+Math.min(n,3)+' از 3';
+  $('qlist').querySelectorAll('li').forEach(li=>{const k=+li.dataset.q,v=k===1?ans.indt:k===2?ans.sizet:ans.ph;li.classList.toggle('cur',k===n);li.classList.toggle('ok',k<n&&k<3||n>3);li.querySelector('em').textContent=k<n?v||'':''});
+  $('qback').hidden=n<2||n>3;
+  if(n===3)setTimeout(()=>$(ans.name?'phone':'name').focus({preventScroll:true}),still?0:300)};
+$('qback').addEventListener('click',()=>go(cur-1,1));
+$('qlist').addEventListener('click',e=>{const li=e.target.closest('li.ok');if(li&&cur<=3)go(+li.dataset.q,1)});
+const pick=k=>{if(!k)return;const b=$('qind').querySelector(`[data-v="${k}"]`);if(!b||cur>1)return;b.classList.add('sel');ans.ind=k;ans.indt=b.querySelector('span').textContent;go(2)};
+go(1);let seen='';try{seen=sessionStorage.getItem('bind')||''}catch(_){}
+pick(document.documentElement.dataset.ind||seen);
+addEventListener('hashchange',()=>{try{pick(sessionStorage.getItem('bind'))}catch(_){}});
+if(!WA){$('qgot').textContent='بھیجیں';$('qgo').querySelector('.ic').remove();$('qagain').remove()}
 f.addEventListener('submit',e=>{e.preventDefault();err.textContent='';
-  const v=id=>$(id).value.trim();
-  const miss=[['name','آپ کا نام'],['co','کمپنی یا اسکول'],['indsel','انڈسٹری'],['email','ای میل']].filter(x=>!v(x[0]));
-  if(miss.length){err.textContent='براہِ کرم یہ لکھیں: '+miss.map(x=>x[1]).join('، ')+'۔';$(miss[0][0]).focus();return}
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))){err.textContent='براہِ کرم ای میل ایڈریس چیک کریں۔';$('email').focus();return}
-  const needs=[...f.querySelectorAll('.checks input:checked')].map(x=>x.value).join(', ')||'Not chosen';
-  const body=`Enquiry for Bhulan ERP\n\nName: ${v('name')}\nJob title: ${v('role')||'-'}\nCompany: ${v('co')}\nIndustry: ${v('indsel')}\nEmployees: ${v('size')}\nLocation: ${v('where')}\nEmail: ${v('email')}\nPhone: ${v('phone')||'-'}\nWants to manage: ${needs}\n\nMessage:\n${v('msg')||'-'}`;
-  out.textContent=body;
-  $('mail').href=`mailto:${TO}?subject=${encodeURIComponent('Bhulan enquiry: '+v('co'))}&body=${encodeURIComponent(body)}`;
-  done.style.display='block';done.focus()});
-$('copy').addEventListener('click',async e=>{try{await navigator.clipboard.writeText(out.textContent);e.target.textContent='کاپی ہو گیا'}catch(_){e.target.textContent='متن منتخب کر کے کاپی کریں'}});
+  const v=id=>$(id).value.trim(),ph=v('phone').replace(/[^\d+]/g,'');ans.name=v('name');ans.ph=v('phone');
+  if(!ans.name){err.textContent='براہِ کرم اپنا نام لکھیں۔';$('name').focus();return}
+  if(ph.replace(/\D/g,'').length<10){err.textContent='براہِ کرم اپنا واٹس ایپ نمبر چیک کریں۔';$('phone').focus();return}
+  const body=`Assalam o Alaikum, I would like a Bhulan ERP demo.\n\nBusiness: ${ans.indt||'-'}\nTeam size: ${ans.size||'-'}\nName: ${ans.name}\nWhatsApp: ${v('phone')}\n\n(Sent from bhulanerp.com)`;
+  const mail=`mailto:${TO}?subject=${encodeURIComponent('Bhulan enquiry: '+ans.name)}&body=${encodeURIComponent(body)}`;
+  $('mail').href=mail;
+  if(WA){const u='https://wa.me/'+WA+'?text='+encodeURIComponent(body);$('qagain').href=u;window.open(u,'_blank','noopener')}
+  else{$('qdone').textContent='آپ کی ای میل ایپ پیغام کے ساتھ کھل گئی ہے۔ وہاں سینڈ دبائیں، ہم جلد جواب دیں گے۔';$('mail').textContent='ای میل ایپ دوبارہ کھولیں';location.href=mail}
+  go(4);$('done').focus({preventScroll:true})});
 }
 </script>
 </body>
