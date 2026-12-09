@@ -238,40 +238,40 @@ UR = {
 'WhatsApp': 'واٹس ایپ',
 'We reply within two working days.': 'ہم دو کاروباری دنوں میں جواب دیتے ہیں۔',
 'Your name': 'آپ کا نام',
-'Job title': 'عہدہ',
-'Company or school': 'کمپنی یا اسکول',
-'Industry': 'انڈسٹری',
+
+
+
 '1 to 25': '1 سے 25',
 '26 to 100': '26 سے 100',
 '101 to 300': '101 سے 300',
-'301 to 1,000': '301 سے 1,000',
-'More than 1,000': '1,000 سے زیادہ',
-'City': 'شہر',
-'Lahore': 'لاہور', 'Karachi': 'کراچی', 'Islamabad': 'اسلام آباد', 'Rawalpindi': 'راولپنڈی', 'Faisalabad': 'فیصل آباد', 'Multan': 'ملتان', 'Gujranwala': 'گوجرانوالہ', 'Sialkot': 'سیالکوٹ', 'Peshawar': 'پشاور', 'Quetta': 'کوئٹہ', 'Hyderabad': 'حیدرآباد',
-'Other city': 'کوئی اور شہر',
-'Work email': 'ای میل',
-'Phone or WhatsApp': 'فون یا واٹس ایپ',
-'What would you like to manage?': 'آپ کیا مینیج کرنا چاہتے ہیں؟',
-'Message': 'پیغام',
-'For example: we run 3 broiler farms and do everything in Excel.': 'مثال کے طور پر: ہمارے 3 برائلر فارم ہیں اور سارا کام Excel میں ہوتا ہے۔',
+
+
+
+
+
+
+
+
+
+
 'Send': 'بھیجیں',
 'We only use your details to reply to you. We never sell or share them.': 'آپ کی معلومات صرف جواب دینے کے لیے استعمال ہوتی ہیں۔ ہم انہیں کبھی بیچتے یا کسی کو نہیں دیتے۔',
-'Almost done: your request is written but not sent yet.': 'تقریباً مکمل: آپ کی درخواست لکھ دی گئی ہے مگر ابھی بھیجی نہیں گئی۔',
-'Open it in your email app and send it to hello@bhulanerp.com. If it does not open, copy the text and email it yourself.': 'اسے اپنی ای میل ایپ میں کھول کر hello@bhulanerp.com پر بھیج دیں۔ اگر نہ کھلے تو متن کاپی کر کے خود ای میل کر دیں۔',
-'Open in my email app': 'ای میل ایپ میں کھولیں',
-'Copy text': 'متن کاپی کریں',
-'Copied': 'کاپی ہو گیا',
-'Select the text and copy it': 'متن منتخب کر کے کاپی کریں',
-'your name': 'آپ کا نام',
-'company or school': 'کمپنی یا اسکول',
-'industry': 'انڈسٹری',
-'work email': 'ای میل',
-'Please check the email address.': 'براہِ کرم ای میل ایڈریس چیک کریں۔',
-'Choose one': 'منتخب کریں',
+
+
+
+
+
+
+
+
+
+
+
+
 'Other': 'دیگر',
-'HR and payroll': 'HR اور پے رول',
-'School management': 'اسکول مینجمنٹ',
-'Shop scanner': 'دکان اسکینر',
+
+
+
 'Biometric devices': 'بائیو میٹرک مشینیں',
 # footer
 'One platform for people, operations and money. Built for Pakistan.': 'عملہ، آپریشنز اور پیسہ، ایک پلیٹ فارم پر۔ پاکستان کے لیے بنا۔',
@@ -434,6 +434,32 @@ UR = {
 'Licences': 'لائسنس',
 'Security licences and CNICs.': 'سیکیورٹی لائسنس اور CNIC۔',
 'Rates and allowances per site.': 'ہر سائٹ کے ریٹس اور الاؤنس۔',
+# contact form, one question at a time
+'One question at a time': 'ایک وقت میں ایک سوال',
+'Step 1 of 3': 'مرحلہ 1 از 3',
+'Done': 'مکمل',
+'What do you need?': 'آپ کو کیا چاہیے؟',
+'How big is your team?': 'آپ کی ٹیم کتنی بڑی ہے؟',
+'Your WhatsApp number': 'آپ کا واٹس ایپ نمبر',
+'Tap your type of business.': 'اپنے کاروبار کی قسم پر ٹیپ کریں۔',
+'How many people work for you?': 'آپ کے پاس کتنے لوگ کام کرتے ہیں؟',
+'A rough number is fine.': 'اندازاً تعداد کافی ہے۔',
+"What's your WhatsApp number?": 'آپ کا واٹس ایپ نمبر کیا ہے؟',
+'We will message you there to set up your demo.': 'ہم ڈیمو طے کرنے کے لیے آپ کو وہیں پیغام بھیجیں گے۔',
+'WhatsApp number': 'واٹس ایپ نمبر',
+'Ahmed Khan': 'احمد خان',
+'Send on WhatsApp': 'واٹس ایپ پر بھیجیں',
+'Thank you': 'شکریہ',
+'WhatsApp has opened with your message. Press send there and we will reply soon.': 'واٹس ایپ آپ کے پیغام کے ساتھ کھل گیا ہے۔ وہاں سینڈ دبائیں، ہم جلد جواب دیں گے۔',
+'Open WhatsApp again': 'واٹس ایپ دوبارہ کھولیں',
+'Email us instead': 'اس کے بجائے ای میل کریں',
+'Back': 'واپس',
+'Prefer email?': 'ای میل بہتر ہے؟',
+'More than 300': '300 سے زیادہ',
+'Please add your name.': 'براہِ کرم اپنا نام لکھیں۔',
+'Please check your WhatsApp number.': 'براہِ کرم اپنا واٹس ایپ نمبر چیک کریں۔',
+'Your email app has opened with your message. Press send there and we will reply soon.': 'آپ کی ای میل ایپ پیغام کے ساتھ کھل گئی ہے۔ وہاں سینڈ دبائیں، ہم جلد جواب دیں گے۔',
+'Open my email app again': 'ای میل ایپ دوبارہ کھولیں',
 }
 
 # Pieces that are not whole text nodes: exact source snippets -> Urdu snippets.
@@ -443,5 +469,5 @@ SNIPPETS = [
  ('See ${d.n.toLowerCase()} in detail ${I(\'arrow\')}', '${d.n}: مکمل تفصیل ${I(\'arrow\')}'),
  ('Bhulan for ${d.n.toLowerCase()}', '${d.n} کے لیے Bhulan'),
  ('Book a demo set up for ${d.n.toLowerCase()}.', '${d.n} کے لیے تیار ڈیمو بُک کریں۔'),
- ("err.textContent='Please add '+miss.map(x=>x[1]).join(', ')+'.'", "err.textContent='براہِ کرم یہ لکھیں: '+miss.map(x=>x[1]).join('، ')+'۔'"),
+ ("'Step '+Math.min(n,3)+' of 3'", "'مرحلہ '+Math.min(n,3)+' از 3'"),
 ]
