@@ -60,8 +60,8 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-l{display:none}:root:not([data-theme=light]) .lg-d{display:block}}
 :root[data-theme=dark] .lg-l{display:none}:root[data-theme=dark] .lg-d{display:block}
 .mark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex:none}
-.mark img{height:28px;width:auto}
-.mark span{font:800 21px Montserrat,sans-serif;letter-spacing:-.03em}.mark em{font-style:normal;color:var(--acc)}
+.mark img{height:34px;width:auto}
+.mark span{font:800 23px Montserrat,sans-serif;letter-spacing:-.03em}.mark em{font-style:normal;color:var(--acc)}
 .top{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;gap:20px;padding:12px max(5vw,16px);max-width:1300px}
 .links{display:flex;gap:0;flex:1;justify-content:center}
@@ -82,6 +82,8 @@ html{scroll-padding-top:76px;scroll-behavior:smooth}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,4vw,64px);align-items:center}
 .badge{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:5px 14px 5px 6px;font-size:14px;font-weight:500;color:var(--soft);margin-bottom:24px}
 .badge b{background:#047567;color:#fff;border-radius:999px;padding:2px 10px;font-size:13px}
+.hlogo{margin:0 0 14px -10px}.hlogo img{width:min(420px,88%);height:auto}
+@media(max-width:600px){.mark img{height:24px}.mark span{font-size:18px}.mark{gap:6px}.hlogo img{width:min(300px,80%)}}
 .hero h1{font-size:clamp(38px,4.6vw,58px);font-weight:800;letter-spacing:-.035em}
 .hero h1 em{font-style:normal;color:var(--acc)}
 .hero .lead{color:var(--soft);font-size:19px;margin-top:20px;max-width:52ch}
@@ -474,7 +476,7 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
 </defs></svg>
 
 <header class="top"><div class="wrap">
-  <a class="mark" href="/#top" aria-label="Bhulan ERP home"><img class="lg-l" src="/logo.png" alt="Bhulan ERP logo" width="115" height="28"><img class="lg-d" src="/logo-light.png" alt="Bhulan ERP logo" width="115" height="28"><span>Bhulan <em>ERP</em></span></a>
+  <a class="mark" href="/#top" aria-label="Bhulan ERP home"><img class="lg-l" src="/logo-echo.svg" alt="Bhulan ERP logo" width="157" height="34"><img class="lg-d" src="/logo-echo-light.svg" alt="Bhulan ERP logo" width="157" height="34"><span>Bhulan <em>ERP</em></span></a>
   <nav class="links" id="links" aria-label="Main"><a href="/#solutions"><svg class="ic"><use href="#i-box"/></svg>Solutions</a><a href="/#industries"><svg class="ic"><use href="#i-factory"/></svg>Industries</a><a href="/#mobile"><svg class="ic"><use href="#i-phone"/></svg>Mobile app</a><a class="mo" href="/#attendance"><svg class="ic"><use href="#i-finger"/></svg>Attendance</a><a href="/#home-auto"><svg class="ic"><use href="#i-home"/></svg>Bhulan Home</a><a class="mo" href="/#faq"><svg class="ic"><use href="#i-chat"/></svg>FAQ</a><a href="/#contact"><svg class="ic"><use href="#i-mail"/></svg>Contact</a></nav>
   <a class="lang" href="/ur/manpower-software/" hreflang="ur" lang="ur">اردو</a>
   <a class="btn s sm demo-n" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">Live demo</a>
@@ -486,6 +488,7 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
 <main id="top">
 <section class="band hero"><div class="waves" aria-hidden="true"><svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 50 Q180 20 360 50 T720 50 T1080 50 T1440 50 T1800 50 T2160 50 T2520 50 T2880 50 V90 H0Z" fill="#047567" opacity=".18"/></svg><svg viewBox="0 0 2880 90" preserveAspectRatio="none"><path d="M0 62 Q240 36 480 62 T960 62 T1440 62 T1920 62 T2400 62 T2880 62 V90 H0Z" fill="#3EC4A0" opacity=".2"/></svg></div><div class="swim" aria-hidden="true"><div class="sw-m"><div class="sw-d"><img src="/dolphin.png" alt="" width="150" height="36"></div><i class="rp r1"></i><i class="rp r2"></i></div></div><div class="wrap">
   <div>
+    <div class="hlogo"><img class="lg-l" src="/logo-echo-full.svg" alt="Bhulan ERP" width="780" height="330"><img class="lg-d" src="/logo-echo-full-light.svg" alt="Bhulan ERP" width="780" height="330"></div>
     <span class="badge"><b>Pakistan</b> For farms, schools, shops and factories</span>
     <h1>Run your whole business on <em>one platform.<svg class="scrib" viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M4 14 C60 4 120 4 170 10 S260 16 296 6"/></svg></em></h1>
     <p class="lead">HR, payroll, inventory, sales and finance, with ready-made solutions for poultry farms, schools, construction and more. On the web and on your phone.</p>
@@ -730,7 +733,7 @@ const ind=x=>inds.find(d=>d.k===x);
 const SL={'poultry':'poultry-farm-software','schools':'school-management-system','construction':'construction-software','retail':'pos-software','manufacturing':'manufacturing-erp','hospitality':'hotel-restaurant-software','facilities':'manpower-software'};
 const IC={poultry:'#D4A017',schools:'#9B51E0',construction:'#F2784B',retail:'#1F9BA6',manufacturing:'#5B6CFF',hospitality:'#E6455C',facilities:'#047567'};
 const K=(n,c)=>`<i class="kl" style="background:${c}">${I(n)}</i>`;
-const DL=(()=>{const im=document.querySelector('.mark .lg-l')||document.querySelector('.mark img');return dark=>`<i class="kl dl"><img src="${(dark?document.querySelector('footer .mark img'):im).src}" alt=""></i>`})();
+const DL=dark=>`<i class="kl dl"><img src="${dark?'/logo-light.png':'/logo.png'}" alt=""></i>`;
 {const KM={apps:['d'],solutions:['d'],flow:['d',1],industries:['dots','#0B2033'],mobile:['phone','#0B2033'],attendance:['finger','#047567'],pakistan:['shield','#0E7C3A'],'home-auto':['home','#2F80ED'],faq:['d'],contact:['d']};
  for(const id in KM){const k=document.querySelector('#'+id+' .kick');if(!k)continue;const m=KM[id];k.insertAdjacentHTML('afterbegin',m[0]==='d'?DL(m[1]):K(m[0],m[1]))}
  const sk=document.querySelector('#hsteps .kick');if(sk)sk.insertAdjacentHTML('afterbegin',K('cal','#2F80ED'));
