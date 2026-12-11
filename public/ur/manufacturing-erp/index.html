@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="site-version" content="2026-12-11-trust-tools">
+<meta name="site-version" content="2026-12-11-excel-pricing-home">
 <!--HEAD-->
 <title>ٹیکسٹائل اور مینوفیکچرنگ ERP پاکستان | Bhulan ERP</title>
 <meta name="description" content="شفٹ کی بائیو میٹرک حاضری، پے رول، خام مال، تیار مال اور ہر پروڈکشن لائن کی لاگت، پاکستان کی ٹیکسٹائل ملز اور فیکٹریوں کے لیے۔">
@@ -469,6 +469,30 @@ html[dir=rtl] .waf{right:auto;left:20px}
 @media(max-width:600px){.waf span{display:none}.waf{padding:14px;right:14px;bottom:14px}html[dir=rtl] .waf{left:14px}}
 .legal nav{display:flex;gap:18px;flex-wrap:wrap}.legal nav a{display:inline;padding:0}
 .soc{display:flex;gap:10px;margin-top:16px}.soc[hidden]{display:none}.soc a{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:#132C40;color:#fff;font:700 13px Inter,sans-serif;padding:0}
+/* Excel vs Bhulan, pricing, Bhulan Home page */
+.vs{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.vs>div{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.1fr) minmax(0,1.1fr);border-top:1px solid var(--line)}
+.vs>div:first-child{border-top:0;background:var(--alt);font-weight:700;font-size:15px}
+.vs>div>*{padding:14px 18px;display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.vs b{font-weight:700}
+.vs .no{color:var(--soft)}.vs .no .ic{stroke:#C0504D;flex:none;margin-top:3px}
+.vs .ok{background:light-dark(#F1F8F4,#0E2422)}.vs .ok .ic{color:var(--acc);flex:none;margin-top:3px}
+.vs>div:first-child .ok{color:var(--acc)}
+@media(max-width:760px){.vs>div{grid-template-columns:minmax(0,1fr)}.vs>div:first-child{display:none}.vs>div>b{padding-bottom:0}}
+.price{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.price>div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(20px,3vw,30px)}
+.price h3{font-size:20px;margin-bottom:6px}.price>div>p{color:var(--soft);font-size:15px}
+.price ul{list-style:none;padding:0;margin:16px 0 0;display:grid;gap:14px}
+.price li{display:flex;gap:12px;align-items:flex-start}.price li b{display:block}.price li span{color:var(--soft);font-size:15px}
+.price li .icb{width:38px;height:38px}
+.price .inc li>.ic{color:var(--acc);flex:none;margin-top:4px}
+.pricing .cta{margin-top:24px}
+@media(max-width:860px){.price{grid-template-columns:minmax(0,1fr)}}
+.hteas{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap;background:light-dark(#EEF4FF,#0F1E33);border:1px solid light-dark(#D6E4FB,#1E3550);border-radius:20px;padding:clamp(24px,4vw,40px)}
+.hteas h2{font-size:clamp(24px,2.6vw,32px)}.hteas p{color:var(--soft);margin-top:8px;max-width:640px}
+html:not([data-page=home]) #home-auto{display:none}
+html[data-page=home] #home-view main section:not(#home-auto):not(#contact),html[data-page=home] #inav{display:none}
+html[data-page=home] #home-auto{padding-top:clamp(28px,3vw,44px)}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap">
 <style>
@@ -543,12 +567,13 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
 <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></symbol>
 <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5M12 16h.01"/></symbol>
 <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
 <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
 </defs></svg>
 
 <header class="top"><div class="wrap">
   <a class="mark" href="/ur/#top" aria-label="Bhulan ERP ہوم"><img class="lg-l" src="/logo-echo.svg" alt="Bhulan ERP لوگو" width="157" height="34"><img class="lg-d" src="/logo-echo-light.svg" alt="Bhulan ERP لوگو" width="157" height="34"><span>Bhulan <em>ERP</em></span></a>
-  <nav class="links" id="links" aria-label="مینو"><a href="/ur/#solutions"><svg class="ic"><use href="#i-box"/></svg>سلوشنز</a><a href="/ur/#industries"><svg class="ic"><use href="#i-factory"/></svg>انڈسٹریز</a><a href="/ur/#mobile"><svg class="ic"><use href="#i-phone"/></svg>موبائل ایپ</a><a class="mo" href="/ur/#attendance"><svg class="ic"><use href="#i-finger"/></svg>حاضری</a><a href="/ur/#home-auto"><svg class="ic"><use href="#i-home"/></svg>Bhulan Home</a><a class="mo" href="/ur/tools/"><svg class="ic"><use href="#i-chart"/></svg>مفت ٹولز</a><a class="mo" href="/ur/#faq"><svg class="ic"><use href="#i-chat"/></svg>سوالات</a><a href="/ur/#contact"><svg class="ic"><use href="#i-mail"/></svg>رابطہ</a></nav>
+  <nav class="links" id="links" aria-label="مینو"><a href="/ur/#solutions"><svg class="ic"><use href="#i-box"/></svg>سلوشنز</a><a href="/ur/#industries"><svg class="ic"><use href="#i-factory"/></svg>انڈسٹریز</a><a href="/ur/#mobile"><svg class="ic"><use href="#i-phone"/></svg>موبائل ایپ</a><a class="mo" href="/ur/#attendance"><svg class="ic"><use href="#i-finger"/></svg>حاضری</a><a href="/ur/#pricing"><svg class="ic"><use href="#i-tag"/></svg>قیمت</a><a class="mo" href="/ur/home-automation/"><svg class="ic"><use href="#i-home"/></svg>Bhulan Home</a><a class="mo" href="/ur/tools/"><svg class="ic"><use href="#i-chart"/></svg>مفت ٹولز</a><a class="mo" href="/ur/#faq"><svg class="ic"><use href="#i-chat"/></svg>سوالات</a><a href="/ur/#contact"><svg class="ic"><use href="#i-mail"/></svg>رابطہ</a></nav>
   <a class="lang" href="/manufacturing-erp/" hreflang="en" lang="en">English</a>
   <a class="btn s sm demo-n" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">لائیو ڈیمو</a>
   <a class="btn p sm" href="/ur/#contact">ہم سے بات کریں</a>
@@ -621,6 +646,11 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
   </div>
 </div></section>
 
+<section class="band" id="excel"><div class="wrap">
+  <div class="head c"><span class="kick">کیوں بدلیں</span><h2>Excel اور رجسٹر بمقابلہ Bhulan</h2><p>زیادہ تر کاروبار Excel اور کاغذ سے شروع ہوتے ہیں۔ Bhulan پر آنے سے یہ بدلتا ہے۔</p></div>
+  <div class="vs"><div><span></span><span class="no">Excel اور رجسٹر</span><span class="ok">Bhulan</span></div><div><b>حاضری</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>کاغذی رجسٹر، یا فنگر پرنٹ مشین جسے کوئی چیک نہیں کرتا</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>فنگر پرنٹ، چہرہ، QR یا فون، سیدھا پے رول میں</span></span></div><div><b>پے رول</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہر مہینے فارمولے دوبارہ لکھنا، اور ایک غلطی کا نقصان</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ٹیکس، EOBI، اوور ٹائم اور قرض کا حساب خود بخود</span></span></div><div><b>اسٹاک</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہاتھ سے گنتی، اور پتہ صرف مہینے کے آخر میں</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر فروخت اور ڈیلیوری کے ساتھ اپ ڈیٹ، اسٹاک کم ہونے پر الرٹ</span></span></div><div><b>شناختی کارڈ اور لائسنس</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>میعاد ختم ہونے کا پتہ بہت دیر سے</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>میعاد ختم ہونے سے پہلے یاد دہانی</span></span></div><div><b>کئی سائٹس یا فارمز</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہر سائٹ کی الگ فائل، واٹس ایپ پر اِدھر اُدھر</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر سائٹ ایک جگہ، لائیو</span></span></div><div><b>کون کیا دیکھے</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>جس کے پاس فائل ہو وہ سب کچھ دیکھ لے</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر شخص صرف وہی دیکھے جس کی اس کے عہدے کو اجازت ہو</span></span></div><div><b>فون پر</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>پڑھنا مشکل اور خراب ہونا آسان</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>فون کے لیے بنا، انگریزی یا اردو میں</span></span></div><div><b>اگر لیپ ٹاپ خراب ہو جائے</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>فائلیں گم یا پرانی</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>کلاؤڈ میں محفوظ، کسی بھی ڈیوائس سے کھولیں</span></span></div></div>
+</div></section>
+
 <section class="band" id="industries" style="padding-bottom:24px"><div class="wrap">
   <div class="head c"><span class="kick">انڈسٹریز</span><h2>آپ کی انڈسٹری کے لیے تیار</h2><p>ایک ہی پلیٹ فارم، ہر انڈسٹری کے کام کے انداز کے مطابق۔</p></div>
 </div></section>
@@ -674,6 +704,29 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
   </div>
   <p class="more"><a href="/privacy/">ہماری پرائیویسی پالیسی پڑھیں</a></p>
 </div></section>
+
+<section class="band alt pricing" id="pricing"><div class="wrap">
+  <div class="head"><span class="kick">قیمت</span><h2>قیمت کیسے طے ہوتی ہے</h2><p>ہر کاروبار مختلف ہوتا ہے، اس لیے مختصر بات چیت کے بعد ہم آپ کو صاف تحریری کوٹیشن بھیجتے ہیں۔ اس میں یہ چیزیں دیکھی جاتی ہیں۔</p></div>
+  <div class="price">
+    <div><h3>آپ کی قیمت کس چیز سے طے ہوتی ہے</h3><p>جو استعمال کریں صرف اسی کی ادائیگی، اس سے زیادہ نہیں۔</p><ul>
+      <li><span class="icb"><svg class="ic"><use href="#i-box"/></svg></span><div><b>آپ کی چنی ہوئی ایپس</b><span>ایک دو سے شروع کریں، جب تیار ہوں مزید شامل کریں۔</span></div></li>
+      <li><span class="icb"><svg class="ic"><use href="#i-people"/></svg></span><div><b>آپ کی ٹیم کا سائز</b><span>سسٹم پر ملازمین اور یوزرز کی تعداد۔</span></div></li>
+      <li><span class="icb"><svg class="ic"><use href="#i-pin"/></svg></span><div><b>آپ کی سائٹس</b><span>آپ کتنے فارمز، اسکول، دکانیں یا سائٹس چلاتے ہیں۔</span></div></li>
+    </ul></div>
+    <div class="inc"><h3>ہمیشہ شامل</h3><p>کوئی چھپے چارجز نہیں۔ سب کچھ آپ کی کوٹیشن میں لکھا ہوتا ہے۔</p><ul>
+      <li><svg class="ic"><use href="#i-tick"/></svg><div><b>آپ کے اپنے ڈیٹا کے ساتھ ڈیمو</b><span>کچھ بھی ادا کرنے سے پہلے اسے اپنے کاروبار کے لیے چلتا دیکھیں۔</span></div></li>
+      <li><svg class="ic"><use href="#i-tick"/></svg><div><b>سیٹ اپ اور ڈیٹا کی منتقلی</b><span>ہم سسٹم سیٹ کرتے ہیں اور آپ کی Excel شیٹس خود منتقل کرتے ہیں۔</span></div></li>
+      <li><svg class="ic"><use href="#i-tick"/></svg><div><b>آپ کی ٹیم کی ٹریننگ</b><span>اردو یا انگریزی میں، دفتر کے عملے اور سائٹ پر کام کرنے والوں کے لیے۔</span></div></li>
+      <li><svg class="ic"><use href="#i-tick"/></svg><div><b>واٹس ایپ پر مدد</b><span>جب کہیں اٹکیں، ہمیں میسج کریں۔</span></div></li>
+    </ul></div>
+  </div>
+  <div class="cta"><a class="btn p wa-q" href="/ur/#contact">کوٹیشن لیں</a><a class="btn s" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">لائیو ڈیمو آزمائیں</a></div>
+</div></section>
+
+<section class="band" id="hteaser"><div class="wrap"><div class="hteas">
+  <div><span class="kick">Bhulan Home</span><h2>گھروں اور فارم ہاؤسز کے لیے اسمارٹ کنٹرول</h2><p>لائٹس، AC، کیمرے، سولر اور لوڈ شیڈنگ، گیس اور پانی کے الرٹ، سب ایک ایپ سے۔ ہماری ٹیم لگاتی ہے اور سپورٹ کرتی ہے۔</p></div>
+  <a class="btn p" href="/ur/home-automation/">Bhulan Home دیکھیں</a>
+</div></div></section>
 
 <section class="band home2" id="home-auto"><div class="wrap">
   <div class="hhero">
@@ -752,9 +805,9 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
 <footer class="band"><div class="wrap">
   <div class="fgrid">
     <div><a class="mark" href="/ur/#top"><img src="/logo-light.png" alt=""><span>Bhulan <em>ERP</em></span></a><p style="margin-top:14px;max-width:32ch">عملہ، آپریشنز اور پیسہ، ایک پلیٹ فارم پر۔ پاکستان کے لیے بنا۔</p><div class="soc" id="soc" hidden></div></div>
-    <div><h4>پلیٹ فارم</h4><a href="/ur/#solutions">سلوشنز</a><a href="/ur/#mobile">موبائل ایپ</a><a href="/ur/#attendance">حاضری</a><a href="/ur/#pakistan">پاکستان کے لیے بنا</a><a href="/ur/#trust">ڈیٹا کی حفاظت</a><a href="/ur/tools/">مفت ٹولز</a></div>
+    <div><h4>پلیٹ فارم</h4><a href="/ur/#solutions">سلوشنز</a><a href="/ur/#mobile">موبائل ایپ</a><a href="/ur/#attendance">حاضری</a><a href="/ur/#pakistan">پاکستان کے لیے بنا</a><a href="/ur/#excel">Bhulan بمقابلہ Excel</a><a href="/ur/#pricing">قیمت</a><a href="/ur/#trust">ڈیٹا کی حفاظت</a><a href="/ur/tools/">مفت ٹولز</a></div>
     <div><h4>انڈسٹریز</h4><a href="/ur/poultry-farm-software/">پولٹری فارمز</a><a href="/ur/school-management-system/">اسکول</a><a href="/ur/construction-software/">کنسٹرکشن</a><a href="/ur/#industries">تمام انڈسٹریز</a></div>
-    <div><h4>پراڈکٹس</h4><a href="/ur/#top">Bhulan ERP</a><a href="/ur/#home-auto">Bhulan Home</a></div>
+    <div><h4>پراڈکٹس</h4><a href="/ur/#top">Bhulan ERP</a><a href="/ur/home-automation/">Bhulan Home</a></div>
     <div><h4>رابطہ</h4><a href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">لائیو ڈیمو</a><a href="/ur/#contact">ڈیمو بُک کریں</a><a href="mailto:hello@bhulanerp.com">hello@bhulanerp.com</a><a href="/ur/#faq">سوالات</a></div>
   </div>
   <div class="legal"><span>© <span id="yr">2026</span> Bhulan ERP</span><nav aria-label="قانونی"><a href="/privacy/">پرائیویسی پالیسی</a><a href="/terms/">استعمال کی شرائط</a><span>اسکرینز پر نمونے کا ڈیٹا دکھایا گیا ہے۔</span></nav></div>
@@ -823,7 +876,7 @@ const SL={'poultry':'poultry-farm-software','schools':'school-management-system'
 const IC={poultry:'#D4A017',schools:'#9B51E0',construction:'#F2784B',retail:'#1F9BA6',manufacturing:'#5B6CFF',hospitality:'#E6455C',facilities:'#047567'};
 const K=(n,c)=>`<i class="kl" style="background:${c}">${I(n)}</i>`;
 const DL=dark=>`<i class="kl dl"><img src="${dark?'/logo-light.png':'/logo.png'}" alt=""></i>`;
-{const KM={apps:['d'],solutions:['d'],flow:['d',1],industries:['dots','#0B2033'],mobile:['phone','#0B2033'],attendance:['finger','#047567'],pakistan:['shield','#0E7C3A'],'home-auto':['home','#2F80ED'],faq:['d'],contact:['d']};
+{const KM={apps:['d'],solutions:['d'],flow:['d',1],industries:['dots','#0B2033'],mobile:['phone','#0B2033'],attendance:['finger','#047567'],pakistan:['shield','#0E7C3A'],'home-auto':['home','#2F80ED'],hteaser:['home','#2F80ED'],excel:['chart','#047567'],pricing:['tag','#0B2033'],faq:['d'],contact:['d']};
  for(const id in KM){const k=document.querySelector('#'+id+' .kick');if(!k)continue;const m=KM[id];k.insertAdjacentHTML('afterbegin',m[0]==='d'?DL(m[1]):K(m[0],m[1]))}
  const sk=document.querySelector('#hsteps .kick');if(sk)sk.insertAdjacentHTML('afterbegin',K('cal','#2F80ED'));
  document.querySelectorAll('.flowb,.ctaband').forEach(e=>e.insertAdjacentHTML('beforeend',`<img class="wm" src="${document.querySelector('footer .mark img').src}" alt="" aria-hidden="true">`))}
@@ -839,6 +892,7 @@ ${d.extra?`<section class="band"><div class="wrap"><div class="head"><h2>دو م
 <section class="band${d.extra?' alt':''}"><div class="wrap"><div class="ctaband"><div><h2 style="font-size:clamp(24px,2.6vw,32px)">Bhulan کو اپنے ڈیٹا کے ساتھ دیکھیں</h2><p>${d.n} کے لیے تیار ڈیمو بُک کریں۔</p></div><div class="cta" style="margin:0"><a class="btn p" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">لائیو ڈیمو آزمائیں</a><a class="btn o" href="/ur/#contact">ڈیمو بُک کریں</a></div></div></div></section>`;
 
 const faqs=[['شروع کیسے کریں؟','رابطہ فارم پُر کریں۔ ہم آپ کی انڈسٹری کے لیے ڈیمو تیار کرتے ہیں اور آپ کا Excel ڈیٹا خود منتقل کر دیتے ہیں۔ یا ابھی لائیو ڈیمو آزمائیں۔'],
+['Bhulan کی قیمت کتنی ہے؟','یہ آپ کی چنی ہوئی ایپس، ٹیم کے سائز اور سائٹس کی تعداد پر منحصر ہے۔ اپنے کاروبار کے بارے میں بتائیں، ہم آپ کو صاف تحریری کوٹیشن بھیجیں گے۔ لائیو ڈیمو مفت ہے۔'],
 ['کیا Bhulan صرف HR اور پے رول کے لیے ہے؟','نہیں۔ اس میں HR، پے رول، انوینٹری، خریداری، سیلز، فنانس اور رپورٹس شامل ہیں، ساتھ ہی پولٹری فارمز، اسکولوں، دکانوں اور دیگر کاروبار کے مکمل سلوشنز بھی۔'],
 ['کیا موبائل ایپ موجود ہے؟','جی ہاں۔ ملازمین چیک اِن کرتے ہیں، تنخواہ کی پرچی دیکھتے ہیں اور چھٹی مانگتے ہیں۔ سپروائزر حاضری لگاتے ہیں اور فارم یا سائٹ کا ڈیٹا درج کرتے ہیں۔ مینیجر کہیں سے بھی منظوری دیتے ہیں۔'],
 ['کیا یہ بائیو میٹرک مشینوں کے ساتھ چلتا ہے؟','جی ہاں۔ Bhulan فنگر پرنٹ اور چہرہ شناخت کرنے والی مشینوں سے جڑتا ہے، اور QR کوڈ اور فون سے چیک اِن بھی ممکن ہے۔ سیٹ اپ کے دوران ہم آپ کی مشین کا ماڈل کنفرم کرتے ہیں۔'],
@@ -859,6 +913,7 @@ addEventListener('hashchange',route);route();
 const WA='923007491298';
 if(WA){const u='https://wa.me/'+WA;const l=$('walink');l.href=u;l.textContent='+'+WA.replace(/^92(\d{3})(\d+)/,'92 $1 $2');$('wabox').hidden=false;document.querySelectorAll('.wa-btn').forEach(b=>{b.href=u;b.target='_blank';b.hidden=false})}
 // floating WhatsApp button on every page
+if(WA){const q=document.querySelector('.wa-q');if(q){q.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Assalam o Alaikum, I would like a quote for Bhulan ERP.');q.target='_blank';q.rel='noopener'}}
 if(WA){const w=$('waf');w.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Assalam o Alaikum, I would like to know more about Bhulan ERP.');w.target='_blank';w.rel='noopener';w.hidden=false}
 // social pages: paste the full link to show the icon in the footer. Empty = hidden.
 const SOCIAL={Facebook:'',LinkedIn:'',YouTube:'',Instagram:''};

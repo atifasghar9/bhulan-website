@@ -132,7 +132,7 @@ def to_urdu(html):
     body = body.replace('href="/#', 'href="/ur/#').replace("'/#'+", "'/ur/#'+").replace('href="/${SL[d.k]}/"', 'href="/ur/${SL[d.k]}/"')
     for _, slug, *_r in PAGES:
         body = body.replace(f'href="/{slug}/"', f'href="/ur/{slug}/"')
-    body = body.replace('href="/tools/', 'href="/ur/tools/')
+    body = body.replace('href="/tools/', 'href="/ur/tools/').replace('href="/home-automation/"', 'href="/ur/home-automation/"')
     head = head.replace('<html lang="en">', '<html lang="ur" dir="rtl">', 1)
     head = head.replace('<meta property="og:locale" content="en_PK">', '<meta property="og:locale" content="ur_PK">\n<meta property="og:locale:alternate" content="en_PK">')
     head = head.replace('</head>', UR_CSS + '\n</head>', 1)
@@ -177,6 +177,27 @@ for key, slug, t_en, d_en, t_ur, d_ur in PAGES:
         out.mkdir(exist_ok=True)
         (out / 'index.html').write_text(page)
     pairs.append((en_url, ur_url))
+
+# Bhulan Home page: the home page with only the Bhulan Home section and the contact form showing
+HOME_AUTO = ('Smart Home Automation in Pakistan | Bhulan Home',
+             'Control lights, AC, cameras and locks from your phone. Solar, UPS and load-shedding status, and gas, smoke and water leak alerts, for homes, farmhouses and staff housing in Pakistan.',
+             'اسمارٹ ہوم آٹومیشن پاکستان | Bhulan Home',
+             'لائٹس، AC، کیمرے اور تالے اپنے فون سے کنٹرول کریں۔ سولر، UPS اور لوڈ شیڈنگ کی صورتحال، اور گیس، دھوئیں اور پانی کے رساؤ کے الرٹ، گھروں، فارم ہاؤسز اور اسٹاف ہاؤسنگ کے لیے۔')
+en_url, ur_url = f'{SITE}/home-automation/', f'{SITE}/ur/home-automation/'
+for lang, base, title, desc, url, out in [('en', home, *HOME_AUTO[:2], en_url, ROOT / 'home-automation'),
+                                          ('ur', ur_home, *HOME_AUTO[2:], ur_url, ROOT / 'ur' / 'home-automation')]:
+    page = set_head(base, title, desc, url, en_url, ur_url)
+    page = crumbs(page, 'Bhulan Home', url, SITE + ('/ur/' if lang == 'ur' else '/'))
+    page = set_lang_link(page, '/home-automation/' if lang == 'ur' else '/ur/home-automation/', lang == 'ur')
+    page = re.sub(r'<html lang="(\w+)"', lambda m: f'<html lang="{m.group(1)}" data-page="home"', page, count=1)
+    # buttons inside the section stay on this page
+    pre = '/ur/' if lang == 'ur' else '/'
+    i = page.index('id="home-auto"'); j = page.index('</section>', page.index('class="huse"'))
+    page = page[:i] + page[i:j].replace(f'href="{pre}#contact"', 'href="#contact"').replace(f'href="{pre}#hsteps"', 'href="#hsteps"') + page[j:]
+    assert 'data-page="home"' in page
+    out.mkdir(exist_ok=True)
+    (out / 'index.html').write_text(page)
+pairs.append((en_url, ur_url))
 
 # free calculators (English + Urdu), privacy and terms (English): tools/build_extra.py
 import build_extra
