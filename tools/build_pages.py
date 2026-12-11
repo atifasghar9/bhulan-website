@@ -132,6 +132,7 @@ def to_urdu(html):
     body = body.replace('href="/#', 'href="/ur/#').replace("'/#'+", "'/ur/#'+").replace('href="/${SL[d.k]}/"', 'href="/ur/${SL[d.k]}/"')
     for _, slug, *_r in PAGES:
         body = body.replace(f'href="/{slug}/"', f'href="/ur/{slug}/"')
+    body = body.replace('href="/tools/', 'href="/ur/tools/')
     head = head.replace('<html lang="en">', '<html lang="ur" dir="rtl">', 1)
     head = head.replace('<meta property="og:locale" content="en_PK">', '<meta property="og:locale" content="ur_PK">\n<meta property="og:locale:alternate" content="en_PK">')
     head = head.replace('</head>', UR_CSS + '\n</head>', 1)
@@ -177,6 +178,11 @@ for key, slug, t_en, d_en, t_ur, d_ur in PAGES:
         (out / 'index.html').write_text(page)
     pairs.append((en_url, ur_url))
 
+# free calculators (English + Urdu), privacy and terms (English): tools/build_extra.py
+import build_extra
+extra_pairs, extra_single = build_extra.build(ROOT, SITE, set_head, crumbs, set_lang_link, esc)
+pairs += extra_pairs
+
 today = datetime.date.today().isoformat()
 def entry(loc, en, ur):
     return (f'  <url><loc>{loc}</loc><lastmod>{today}</lastmod>'
@@ -186,5 +192,6 @@ def entry(loc, en, ur):
 (ROOT / 'sitemap.xml').write_text(
     '<?xml version="1.0" encoding="UTF-8"?>\n'
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
-    + ''.join(entry(en, en, ur) + entry(ur, en, ur) for en, ur in pairs) + '</urlset>\n')
-print('built', 2 * len(PAGES) + 1, 'pages + sitemap,', 2 * len(pairs), 'URLs')
+    + ''.join(entry(en, en, ur) + entry(ur, en, ur) for en, ur in pairs)
+    + ''.join(f'  <url><loc>{u}</loc><lastmod>{today}</lastmod></url>\n' for u in extra_single) + '</urlset>\n')
+print('built', 2 * len(PAGES) + 2, 'home and industry pages,', 2 * len(extra_pairs) + len(extra_single), 'extra pages + sitemap,', 2 * len(pairs) + len(extra_single), 'URLs')

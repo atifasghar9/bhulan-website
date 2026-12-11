@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="site-version" content="2026-12-10-urdu-natural">
+<meta name="site-version" content="2026-12-11-trust-tools">
 <!--HEAD-->
 <title>Bhulan ERP | HR, Payroll and ERP Software in Pakistan</title>
 <meta name="description" content="HR, payroll, attendance, inventory, sales and accounts software for Pakistan, with FBR tax, EOBI and a mobile app. Ready for poultry farms, schools, construction and shops.">
@@ -454,6 +454,23 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
 .top .mark:hover img{animation:bob .9s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:none}30%{transform:translateY(-3px) rotate(-7deg)}65%{transform:translateY(1px) rotate(5deg)}}
 }
+/* product tour video, trust cards, WhatsApp float, footer extras */
+.vwin{max-width:1040px;margin:0 auto;font-size:12px}
+.vwin video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:#0B2033}
+.tour .cta{justify-content:center;margin-top:26px}
+.trust .uae{grid-template-columns:repeat(3,minmax(0,1fr))}
+.trust .uae>div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.trust .more{margin-top:22px;font-weight:600}
+@media(max-width:960px){.trust .uae{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.trust .uae{grid-template-columns:minmax(0,1fr)}}
+.waf{position:fixed;right:20px;bottom:20px;z-index:60;display:flex;align-items:center;gap:10px;background:#25D366;color:#073B2E;font:700 15px Inter,sans-serif;text-decoration:none;border-radius:999px;padding:12px 18px 12px 14px;box-shadow:0 10px 30px -8px #0B203366,0 2px 6px #0B203322;transition:transform .2s ease,box-shadow .2s ease}
+.waf[hidden]{display:none}
+.waf:hover{transform:translateY(-2px);box-shadow:0 14px 34px -8px #0B203377}
+.waf svg{width:26px;height:26px;flex:none}
+html[dir=rtl] .waf{right:auto;left:20px}
+@media(max-width:600px){.waf span{display:none}.waf{padding:14px;right:14px;bottom:14px}html[dir=rtl] .waf{left:14px}}
+.legal nav{display:flex;gap:18px;flex-wrap:wrap}.legal nav a{display:inline;padding:0}
+.soc{display:flex;gap:10px;margin-top:16px}.soc[hidden]{display:none}.soc a{display:grid;place-items:center;width:36px;height:36px;border-radius:9px;background:#132C40;color:#fff;font:700 13px Inter,sans-serif;padding:0}
 </style>
 </head>
 <body>
@@ -509,7 +526,7 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
 
 <header class="top"><div class="wrap">
   <a class="mark" href="/#top" aria-label="Bhulan ERP home"><img class="lg-l" src="/logo-echo.svg" alt="Bhulan ERP logo" width="157" height="34"><img class="lg-d" src="/logo-echo-light.svg" alt="Bhulan ERP logo" width="157" height="34"><span>Bhulan <em>ERP</em></span></a>
-  <nav class="links" id="links" aria-label="Main"><a href="/#solutions"><svg class="ic"><use href="#i-box"/></svg>Solutions</a><a href="/#industries"><svg class="ic"><use href="#i-factory"/></svg>Industries</a><a href="/#mobile"><svg class="ic"><use href="#i-phone"/></svg>Mobile app</a><a class="mo" href="/#attendance"><svg class="ic"><use href="#i-finger"/></svg>Attendance</a><a href="/#home-auto"><svg class="ic"><use href="#i-home"/></svg>Bhulan Home</a><a class="mo" href="/#faq"><svg class="ic"><use href="#i-chat"/></svg>FAQ</a><a href="/#contact"><svg class="ic"><use href="#i-mail"/></svg>Contact</a></nav>
+  <nav class="links" id="links" aria-label="Main"><a href="/#solutions"><svg class="ic"><use href="#i-box"/></svg>Solutions</a><a href="/#industries"><svg class="ic"><use href="#i-factory"/></svg>Industries</a><a href="/#mobile"><svg class="ic"><use href="#i-phone"/></svg>Mobile app</a><a class="mo" href="/#attendance"><svg class="ic"><use href="#i-finger"/></svg>Attendance</a><a href="/#home-auto"><svg class="ic"><use href="#i-home"/></svg>Bhulan Home</a><a class="mo" href="/tools/"><svg class="ic"><use href="#i-chart"/></svg>Free tools</a><a class="mo" href="/#faq"><svg class="ic"><use href="#i-chat"/></svg>FAQ</a><a href="/#contact"><svg class="ic"><use href="#i-mail"/></svg>Contact</a></nav>
   <a class="lang" href="/ur/" hreflang="ur" lang="ur">اردو</a>
   <a class="btn s sm demo-n" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">Live demo</a>
   <a class="btn p sm" href="/#contact">Talk to us</a>
@@ -554,6 +571,12 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
 <section class="strip" aria-label="Industries"><div class="wrap" id="strip"><p>Solutions for</p></div></section>
 
 <section class="band" style="padding-bottom:0;padding-top:28px"><div class="wrap stats"><div><b>9</b><span>Modules on one platform</span></div><div><b>7</b><span>Industry solutions ready</span></div><div><b>4</b><span>Ways to mark attendance</span></div><div><b>3</b><span>Web, iPhone and Android</span></div></div></section>
+
+<section class="band tour" id="tour"><div class="wrap">
+  <div class="head c"><span class="kick">Product tour</span><h2>See Bhulan in one minute</h2><p>Real screens from the live demo: a school, a poultry farm, a shop and a construction site.</p></div>
+  <div class="win vwin"><div class="bar"><i></i><i></i><i></i><span>app.bhulanerp.com</span></div><video id="tourv" src="/demo.mp4" poster="/demo-poster.jpg" width="1280" height="720" muted playsinline loop controls preload="none" aria-label="One-minute tour of the Bhulan ERP app"></video></div>
+  <div class="cta"><a class="btn p" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">Try the live demo</a><a class="btn s" href="/#contact">Book a demo</a></div>
+</div></section>
 
 <section class="band" id="apps"><div class="wrap">
   <div class="head c"><span class="kick">All apps</span><h2>One login. Every app your business needs.</h2><p>Pick the apps you need today. They all share the same data, so nothing is typed twice.</p></div>
@@ -615,6 +638,19 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
     <div><span class="icb"><svg class="ic"><use href="#i-people"/></svg></span><h3>Labour rules</h3><p>Minimum wage, overtime, gratuity and provident fund.</p></div>
     <div><span class="icb"><svg class="ic"><use href="#i-bell"/></svg></span><h3>CNIC and licence alerts</h3><p>Reminders before CNICs and licences expire.</p></div>
   </div>
+</div></section>
+
+<section class="band trust" id="trust"><div class="wrap">
+  <div class="head"><span class="kick">Your data</span><h2>Your data is safe, and it stays yours</h2><p>Salaries, CNICs and fees are private. This is how Bhulan looks after them.</p></div>
+  <div class="uae">
+    <div><span class="icb"><svg class="ic"><use href="#i-shield"/></svg></span><h3>Each company sealed off</h3><p>Database rules keep every company's records apart. No other business can see yours.</p></div>
+    <div><span class="icb"><svg class="ic"><use href="#i-people"/></svg></span><h3>Access by role</h3><p>Owners, admins, HR, managers and staff each see only what their role allows.</p></div>
+    <div><span class="icb"><svg class="ic"><use href="#i-lock"/></svg></span><h3>Encrypted</h3><p>Data travels over a secure HTTPS connection and is stored encrypted on Amazon Web Services cloud servers.</p></div>
+    <div><span class="icb"><svg class="ic"><use href="#i-finger"/></svg></span><h3>Personal logins</h3><p>Everyone signs in with their own account. You can remove anyone's access at any time.</p></div>
+    <div><span class="icb"><svg class="ic"><use href="#i-doc"/></svg></span><h3>Export to Excel</h3><p>Download your lists to Excel whenever you want. Your records belong to you.</p></div>
+    <div><span class="icb"><svg class="ic"><use href="#i-tick"/></svg></span><h3>Never sold</h3><p>We never sell, rent or share your data, and there are no adverts in Bhulan.</p></div>
+  </div>
+  <p class="more"><a href="/privacy/">Read our privacy policy</a></p>
 </div></section>
 
 <section class="band home2" id="home-auto"><div class="wrap">
@@ -689,15 +725,17 @@ a.cbox{display:block;text-decoration:none;color:inherit;background:var(--mint);b
 
 <div id="indpage"></div>
 
+<a class="waf" id="waf" href="/#contact" hidden aria-label="Chat on WhatsApp"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3.2A12.7 12.7 0 0 0 5 22.4L3.3 28.7l6.5-1.7A12.7 12.7 0 1 0 16 3.2z"/><path fill="#25D366" d="M16 5.4a10.5 10.5 0 0 0-8.9 16l.3.4-1 3.7 3.8-1 .4.2A10.5 10.5 0 1 0 16 5.4z"/><path fill="#fff" d="M12.2 10.3c-.3-.6-.5-.6-.8-.6h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.8 5.9 5.2 2.9 1.1 3.5.9 4.1.9.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.1-.3-.2-.6-.4l-2.1-1c-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.9-1.7-2.2-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.5l-1-2.6z"/></svg><span>Chat on WhatsApp</span></a>
+
 <footer class="band"><div class="wrap">
   <div class="fgrid">
-    <div><a class="mark" href="/#top"><img src="/logo-light.png" alt=""><span>Bhulan <em>ERP</em></span></a><p style="margin-top:14px;max-width:32ch">One platform for people, operations and money. Built for Pakistan.</p></div>
-    <div><h4>Platform</h4><a href="/#solutions">Solutions</a><a href="/#mobile">Mobile app</a><a href="/#attendance">Attendance</a><a href="/#pakistan">Made for Pakistan</a></div>
+    <div><a class="mark" href="/#top"><img src="/logo-light.png" alt=""><span>Bhulan <em>ERP</em></span></a><p style="margin-top:14px;max-width:32ch">One platform for people, operations and money. Built for Pakistan.</p><div class="soc" id="soc" hidden></div></div>
+    <div><h4>Platform</h4><a href="/#solutions">Solutions</a><a href="/#mobile">Mobile app</a><a href="/#attendance">Attendance</a><a href="/#pakistan">Made for Pakistan</a><a href="/#trust">Data security</a><a href="/tools/">Free tools</a></div>
     <div><h4>Industries</h4><a href="/poultry-farm-software/">Poultry farms</a><a href="/school-management-system/">Schools</a><a href="/construction-software/">Construction</a><a href="/#industries">All industries</a></div>
     <div><h4>Products</h4><a href="/#top">Bhulan ERP</a><a href="/#home-auto">Bhulan Home</a></div>
     <div><h4>Contact</h4><a href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">Live demo</a><a href="/#contact">Book a demo</a><a href="mailto:hello@bhulanerp.com">hello@bhulanerp.com</a><a href="/#faq">FAQ</a></div>
   </div>
-  <div class="legal"><span>© <span id="yr">2026</span> Bhulan ERP</span><span>Screens show sample data.</span></div>
+  <div class="legal"><span>© <span id="yr">2026</span> Bhulan ERP</span><nav aria-label="Legal"><a href="/privacy/">Privacy policy</a><a href="/terms/">Terms of use</a><span>Screens show sample data.</span></nav></div>
 </div></footer>
 
 <script>
@@ -798,7 +836,15 @@ addEventListener('hashchange',route);route();
 // WhatsApp: put the number here in international form, e.g. '923001234567'. Empty = hidden.
 const WA='923007491298';
 if(WA){const u='https://wa.me/'+WA;const l=$('walink');l.href=u;l.textContent='+'+WA.replace(/^92(\d{3})(\d+)/,'92 $1 $2');$('wabox').hidden=false;document.querySelectorAll('.wa-btn').forEach(b=>{b.href=u;b.target='_blank';b.hidden=false})}
+// floating WhatsApp button on every page
+if(WA){const w=$('waf');w.href='https://wa.me/'+WA+'?text='+encodeURIComponent('Assalam o Alaikum, I would like to know more about Bhulan ERP.');w.target='_blank';w.rel='noopener';w.hidden=false}
+// social pages: paste the full link to show the icon in the footer. Empty = hidden.
+const SOCIAL={Facebook:'',LinkedIn:'',YouTube:'',Instagram:''};
+{const ab={Facebook:'f',LinkedIn:'in',YouTube:'yt',Instagram:'ig'},L=Object.entries(SOCIAL).filter(x=>x[1]);
+ if(L.length){$('soc').innerHTML=L.map(([n,u])=>`<a href="${u}" target="_blank" rel="noopener" aria-label="${n}" title="${n}">${ab[n]}</a>`).join('');$('soc').hidden=false}}
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+// product tour plays (muted) when it scrolls into view
+{const v=$('tourv');if(v&&!still&&'IntersectionObserver' in window){new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.4}).observe(v)}}
 // hero phone cycles screens
 {const sc=[...$('heroPhone').children];let n=0;
  if(!still)setInterval(()=>{const a=sc[n];n=(n+1)%sc.length;sc[n].classList.add('on');setTimeout(()=>a.classList.remove('on'),700)},3800)}
