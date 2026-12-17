@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="site-version" content="2026-12-11-excel-pricing-home">
+<meta name="site-version" content="2026-12-17-polish-icons-frames">
 <!--HEAD-->
 <title>مین پاور اور فیسلٹیز مینجمنٹ سافٹ ویئر پاکستان | Bhulan ERP</title>
 <meta name="description" content="کلائنٹ سائٹس پر گارڈز، صفائی اور مینٹیننس کا عملہ: QR یا فون چیک اِن، ہر کلائنٹ کے گھنٹے، انوائس اور EOBI کے ساتھ پے رول۔">
@@ -493,6 +493,35 @@ html[dir=rtl] .waf{right:auto;left:20px}
 html:not([data-page=home]) #home-auto{display:none}
 html[data-page=home] #home-view main section:not(#home-auto):not(#contact),html[data-page=home] #inav{display:none}
 html[data-page=home] #home-auto{padding-top:clamp(28px,3vw,44px)}
+
+/* polish 17 Dec: device frames, small icons, tighter hero */
+.hlogo img{width:min(300px,70%)}
+.tourg{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;max-width:1080px;margin:0 auto}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tl li{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 2px 6px #0B20330a}
+.tl li b{display:block;font-size:15px}.tl li span{display:block;color:var(--soft);font-size:13px}
+.tl .kl{flex:none}
+.laptop{position:relative;max-width:760px;margin:0 auto 0;padding:0 5%}
+.laptop .lscr{background:#0F1E2A;border:1px solid #26394A;border-radius:16px 16px 4px 4px;padding:16px 12px 14px;box-shadow:0 30px 60px -28px #0B203380;position:relative}
+.laptop .lscr::before{content:'';position:absolute;top:6px;left:50%;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:#3A5163}
+.laptop .lscr>.win{border:0;border-radius:4px;box-shadow:none}
+.laptop .lbase{height:12px;margin:0 -5%;background:linear-gradient(#E3E7EA,#A9B3BA);border-radius:2px 2px 14px 14px;position:relative;box-shadow:0 14px 24px -14px #0B203366}
+.laptop .lbase::before{content:'';position:absolute;left:50%;top:0;width:18%;transform:translateX(-50%);height:5px;background:#97A2AA;border-radius:0 0 8px 8px}
+.laptop.sm{max-width:560px}
+.laptop.sm .lscr{padding:12px 9px 10px;border-radius:12px 12px 3px 3px}
+.laptop.sm .lscr::before{top:4px}
+.laptop.sm .lbase{height:9px}
+.stats div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center}
+.stats .si{grid-row:span 2;width:44px;height:44px;border-radius:12px;background:#047567;color:#fff;display:grid;place-items:center}
+.stats .si .ic{width:22px;height:22px;stroke:#fff;margin:0}
+.applist .ai{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#E4F3EF;color:#047567;margin-bottom:8px}
+.applist .ai .ic{width:18px;height:18px;stroke:#047567;margin:0}
+.vs b{display:flex;align-items:center;gap:8px}.vs b .ic{stroke:#047567;flex:none;width:16px;height:16px;margin:0}
+.faq summary{justify-content:flex-start;align-items:center;gap:10px}.faq summary::after{margin-left:auto}
+.faq summary::before{content:'?';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:#E4F3EF;color:#047567;font:700 13px Inter,sans-serif}
+@media(prefers-color-scheme:dark){.tl li{background:#122434;border-color:#22394C}.applist .ai,.faq summary::before{background:#17324A;color:#3EC4A0}.applist .ai .ic,.vs b .ic{stroke:#3EC4A0}}
+@media(max-width:900px){.tourg{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.tourg .laptop{order:-1}}
+@media(max-width:600px){.tl{gap:8px}.tl li{padding:9px 10px;gap:9px}.tl li b{font-size:14px}.tl li span{display:none}.tl li:last-child{grid-column:1/-1}.hlogo img{width:min(220px,64%)}.laptop{padding:0 3%}.laptop .lbase{margin:0 -3%}.laptop .lscr{padding:10px 6px 8px}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap">
 <style>
@@ -617,11 +646,12 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
 
 <section class="strip" aria-label="کاروبار"><div class="wrap" id="strip"><p>ان کاروباروں کے لیے</p></div></section>
 
-<section class="band" style="padding-bottom:0;padding-top:28px"><div class="wrap stats"><div><b>9</b><span>حصے، ایک ہی سسٹم میں</span></div><div><b>7</b><span>کاروباروں کے لیے تیار</span></div><div><b>4</b><span>حاضری لگانے کے طریقے</span></div><div><b>3</b><span>ویب، iPhone اور Android</span></div></div></section>
+<section class="band" style="padding-bottom:0;padding-top:28px"><div class="wrap stats"><div><i class="si"><svg class="ic"><use href="#i-box"/></svg></i><b>9</b><span>حصے، ایک ہی سسٹم میں</span></div><div><i class="si"><svg class="ic"><use href="#i-factory"/></svg></i><b>7</b><span>کاروباروں کے لیے تیار</span></div><div><i class="si"><svg class="ic"><use href="#i-finger"/></svg></i><b>4</b><span>حاضری لگانے کے طریقے</span></div><div><i class="si"><svg class="ic"><use href="#i-phone"/></svg></i><b>3</b><span>ویب، iPhone اور Android</span></div></div></section>
 
 <section class="band tour" id="tour"><div class="wrap">
   <div class="head c"><span class="kick">ایپ کی سیر</span><h2>ایک منٹ میں Bhulan دیکھیں</h2><p>لائیو ڈیمو کی اصل اسکرینیں: ایک اسکول، ایک پولٹری فارم، ایک دکان اور ایک تعمیراتی سائٹ۔</p></div>
-  <div class="win vwin"><div class="bar"><i></i><i></i><i></i><span>app.bhulanerp.com</span></div><video id="tourv" src="/demo.mp4" poster="/demo-poster.jpg" width="1280" height="720" muted playsinline loop controls preload="none" aria-label="Bhulan ERP ایپ کی ایک منٹ کی سیر"></video></div>
+  <div class="tourg"><ul class="tl"><li><i class="kl" style="background:#9B51E0"><svg class="ic"><use href="#i-school"/></svg></i><div><b>اسکول</b><span>طلبہ، فیس اور حاضری</span></div></li><li><i class="kl" style="background:#D4A017"><svg class="ic"><use href="#i-egg"/></svg></i><div><b>پولٹری فارم</b><span>مرغیاں، فیڈ، انڈے اور FCR</span></div></li><li><i class="kl" style="background:#1F9BA6"><svg class="ic"><use href="#i-shop"/></svg></i><div><b>دکان اور POS</b><span>اسکین کریں، بیچیں اور اسٹاک دیکھیں</span></div></li><li><i class="kl" style="background:#F2784B"><svg class="ic"><use href="#i-crane"/></svg></i><div><b>تعمیراتی سائٹ</b><span>سائٹ کی حاضری اور منصوبے کی لاگت</span></div></li><li><i class="kl" style="background:#0B2033"><svg class="ic"><use href="#i-phone"/></svg></i><div><b>ویب اور فون</b><span>ہر اسکرین پر ایک ہی ڈیٹا</span></div></li></ul>
+  <div class="laptop"><div class="lscr"><div class="win vwin"><div class="bar"><i></i><i></i><i></i><span>app.bhulanerp.com</span></div><video id="tourv" src="/demo.mp4" poster="/demo-poster.jpg" width="1280" height="720" muted playsinline loop controls preload="none" aria-label="Bhulan ERP ایپ کی ایک منٹ کی سیر"></video></div></div><div class="lbase"></div></div></div>
   <div class="cta"><a class="btn p" href="https://app.bhulanerp.com/#/demo" target="_blank" rel="noopener">لائیو ڈیمو آزمائیں</a><a class="btn s" href="/ur/#contact">ڈیمو بُک کریں</a></div>
 </div></section>
 
@@ -648,7 +678,7 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
 
 <section class="band" id="excel"><div class="wrap">
   <div class="head c"><span class="kick">کیوں بدلیں</span><h2>Excel اور رجسٹر بمقابلہ Bhulan</h2><p>زیادہ تر کاروبار Excel اور کاغذ سے شروع ہوتے ہیں۔ Bhulan پر آنے سے یہ بدلتا ہے۔</p></div>
-  <div class="vs"><div><span></span><span class="no">Excel اور رجسٹر</span><span class="ok">Bhulan</span></div><div><b>حاضری</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>کاغذی رجسٹر، یا فنگر پرنٹ مشین جسے کوئی چیک نہیں کرتا</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>فنگر پرنٹ، چہرہ، QR یا فون، سیدھا پے رول میں</span></span></div><div><b>پے رول</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہر مہینے فارمولے دوبارہ لکھنا، اور ایک غلطی کا نقصان</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ٹیکس، EOBI، اوور ٹائم اور قرض کا حساب خود بخود</span></span></div><div><b>اسٹاک</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہاتھ سے گنتی، اور پتہ صرف مہینے کے آخر میں</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر فروخت اور ڈیلیوری کے ساتھ خود بخود درست، اسٹاک کم ہونے پر یاد دہانی</span></span></div><div><b>شناختی کارڈ اور لائسنس</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>میعاد ختم ہونے کا پتہ بہت دیر سے</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>میعاد ختم ہونے سے پہلے یاد دہانی</span></span></div><div><b>کئی سائٹس یا فارمز</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہر سائٹ کی الگ فائل، واٹس ایپ پر اِدھر اُدھر</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر سائٹ ایک جگہ، ہر وقت تازہ</span></span></div><div><b>کون کیا دیکھے</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>جس کے پاس فائل ہو وہ سب کچھ دیکھ لے</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر شخص صرف وہی دیکھے جس کی اس کے عہدے کو اجازت ہو</span></span></div><div><b>فون پر</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>پڑھنا مشکل اور خراب ہونا آسان</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>فون کے لیے بنا، انگریزی یا اردو میں</span></span></div><div><b>اگر لیپ ٹاپ خراب ہو جائے</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>فائلیں گم یا پرانی</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>انٹرنیٹ پر محفوظ، کسی بھی فون یا کمپیوٹر سے کھولیں</span></span></div></div>
+  <div class="vs"><div><span></span><span class="no">Excel اور رجسٹر</span><span class="ok">Bhulan</span></div><div><b><svg class="ic"><use href="#i-clock"/></svg>حاضری</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>کاغذی رجسٹر، یا فنگر پرنٹ مشین جسے کوئی چیک نہیں کرتا</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>فنگر پرنٹ، چہرہ، QR یا فون، سیدھا پے رول میں</span></span></div><div><b><svg class="ic"><use href="#i-pay"/></svg>پے رول</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہر مہینے فارمولے دوبارہ لکھنا، اور ایک غلطی کا نقصان</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ٹیکس، EOBI، اوور ٹائم اور قرض کا حساب خود بخود</span></span></div><div><b><svg class="ic"><use href="#i-box"/></svg>اسٹاک</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہاتھ سے گنتی، اور پتہ صرف مہینے کے آخر میں</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر فروخت اور ڈیلیوری کے ساتھ خود بخود درست، اسٹاک کم ہونے پر یاد دہانی</span></span></div><div><b><svg class="ic"><use href="#i-doc"/></svg>شناختی کارڈ اور لائسنس</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>میعاد ختم ہونے کا پتہ بہت دیر سے</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>میعاد ختم ہونے سے پہلے یاد دہانی</span></span></div><div><b><svg class="ic"><use href="#i-pin"/></svg>کئی سائٹس یا فارمز</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>ہر سائٹ کی الگ فائل، واٹس ایپ پر اِدھر اُدھر</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر سائٹ ایک جگہ، ہر وقت تازہ</span></span></div><div><b><svg class="ic"><use href="#i-lock"/></svg>کون کیا دیکھے</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>جس کے پاس فائل ہو وہ سب کچھ دیکھ لے</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>ہر شخص صرف وہی دیکھے جس کی اس کے عہدے کو اجازت ہو</span></span></div><div><b><svg class="ic"><use href="#i-phone"/></svg>فون پر</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>پڑھنا مشکل اور خراب ہونا آسان</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>فون کے لیے بنا، انگریزی یا اردو میں</span></span></div><div><b><svg class="ic"><use href="#i-shield"/></svg>اگر لیپ ٹاپ خراب ہو جائے</b><span class="no"><svg class="ic"><use href="#i-x"/></svg><span>فائلیں گم یا پرانی</span></span><span class="ok"><svg class="ic"><use href="#i-tick"/></svg><span>انٹرنیٹ پر محفوظ، کسی بھی فون یا کمپیوٹر سے کھولیں</span></span></div></div>
 </div></section>
 
 <section class="band" id="industries" style="padding-bottom:24px"><div class="wrap">
@@ -663,10 +693,10 @@ html[dir=rtl] .lang{font-family:Inter,sans-serif}
   <div class="phones" id="phones"></div>
   <div class="stores"><span><svg class="ic"><use href="#i-phone"/></svg>iPhone اور Android</span><span><svg class="ic"><use href="#i-face"/></svg>Face ID اور فنگر پرنٹ سے لاگ اِن</span><span><svg class="ic"><use href="#i-qr"/></svg>بلٹ اِن QR اور بارکوڈ اسکینر</span></div>
   <div class="applist">
-    <div><h3>ملازمین</h3><p>تنخواہ کی پرچی، چھٹی کی درخواست، دستاویزات اور چیک اِن۔</p></div>
-    <div><h3>سپروائزرز</h3><p>سائٹ اور شفٹ کی حاضری لگائیں، فارم کا ڈیٹا درج کریں۔</p></div>
-    <div><h3>مینیجرز</h3><p>چھٹی، اوور ٹائم اور خریداری کہیں سے بھی منظور کریں۔</p></div>
-    <div><h3>مالکان</h3><p>ہر سائٹ، فارم اور اسکول کے تازہ اعداد و شمار۔</p></div>
+    <div><i class="ai"><svg class="ic"><use href="#i-people"/></svg></i><h3>ملازمین</h3><p>تنخواہ کی پرچی، چھٹی کی درخواست، دستاویزات اور چیک اِن۔</p></div>
+    <div><i class="ai"><svg class="ic"><use href="#i-clock"/></svg></i><h3>سپروائزرز</h3><p>سائٹ اور شفٹ کی حاضری لگائیں، فارم کا ڈیٹا درج کریں۔</p></div>
+    <div><i class="ai"><svg class="ic"><use href="#i-tick"/></svg></i><h3>مینیجرز</h3><p>چھٹی، اوور ٹائم اور خریداری کہیں سے بھی منظور کریں۔</p></div>
+    <div><i class="ai"><svg class="ic"><use href="#i-chart"/></svg></i><h3>مالکان</h3><p>ہر سائٹ، فارم اور اسکول کے تازہ اعداد و شمار۔</p></div>
   </div>
 </div></section>
 
@@ -845,7 +875,7 @@ const feats=[
  m:`<div class="win"><div class="bar"><i></i><i></i><i></i><span>Inventory · All stores</span></div><div class="main"><div class="pn tw"><table><thead><tr><th>Item</th><th>Store</th><th class="n">In stock</th><th>Status</th></tr></thead><tbody><tr><td>Broiler starter feed</td><td>Farm 1</td><td class="n">42 t</td><td><span class="pill">OK</span></td></tr><tr><td>Layer feed</td><td>Main store</td><td class="n">9 t</td><td><span class="pill w">6 days left</span></td></tr><tr><td>Cement OPC</td><td>DHA site</td><td class="n">1,250 bags</td><td><span class="pill">OK</span></td></tr><tr><td>ND vaccine</td><td>Farm 2</td><td class="n">12 vials</td><td><span class="pill w">Reorder</span></td></tr><tr><td>Egg trays</td><td>Packing</td><td class="n">8,400</td><td><span class="pill">OK</span></td></tr></tbody></table></div></div></div>`},
 {t:'ہر سائٹ، فارم یا اسکول کا منافع',p:'اخراجات اور آمدنی خود بخود درست جگہ درج ہوتے ہیں، تاکہ آپ دیکھ سکیں کہ کاروبار کا ہر حصہ کتنا کما رہا ہے۔',b:['نفع نقصان، اسی وقت','ہر بیچ، منصوبے یا کلاس کی لاگت','جب چاہیں Excel فائل بنائیں'],
  m:`<div class="win"><div class="bar"><i></i><i></i><i></i><span>Reports · Profit by unit</span></div><div class="main"><div class="mh"><div><b>Profit by unit, November</b><small>Income and cost, Rs</small></div></div><div class="pn" id="pl"></div></div></div>`}];
-$('feats').innerHTML=feats.map((f,i)=>`<div class="feat${i%2?' r':''}"><div><h3>${f.t}</h3><p>${f.p}</p><ul>${f.b.map(x=>`<li>${I('tick')}${x}</li>`).join('')}</ul></div><div>${f.m}</div></div>`).join('');
+$('feats').innerHTML=feats.map((f,i)=>`<div class="feat${i%2?' r':''}"><div><h3>${f.t}</h3><p>${f.p}</p><ul>${f.b.map(x=>`<li>${I('tick')}${x}</li>`).join('')}</ul></div><div><div class="laptop sm"><div class="lscr">${f.m}</div><div class="lbase"></div></div></div></div>`).join('');
 $('pl').innerHTML=[['Broiler farm 1',420,310],['Layer farm 2',360,250],['DHA site',880,790],['Retail branch',240,170]].map(r=>`<div class="hb"><span>${r[0]}</span><div><i style="width:${r[1]/9}%"></i></div></div><div class="hb"><span></span><div><i class="c" style="width:${r[2]/9}%"></i></div></div>`).join('')+'<p style="font-size:11px;color:#5A6873;margin-top:6px">Dark: income · Light: cost (Rs, lakh)</p>';
 
 const inds=[
@@ -875,9 +905,8 @@ const ind=x=>inds.find(d=>d.k===x);
 const SL={'poultry':'poultry-farm-software','schools':'school-management-system','construction':'construction-software','retail':'pos-software','manufacturing':'manufacturing-erp','hospitality':'hotel-restaurant-software','facilities':'manpower-software'};
 const IC={poultry:'#D4A017',schools:'#9B51E0',construction:'#F2784B',retail:'#1F9BA6',manufacturing:'#5B6CFF',hospitality:'#E6455C',facilities:'#047567'};
 const K=(n,c)=>`<i class="kl" style="background:${c}">${I(n)}</i>`;
-const DL=dark=>`<i class="kl dl"><img src="${dark?'/logo-light.png':'/logo.png'}" alt=""></i>`;
-{const KM={apps:['d'],solutions:['d'],flow:['d',1],industries:['dots','#0B2033'],mobile:['phone','#0B2033'],attendance:['finger','#047567'],pakistan:['shield','#0E7C3A'],'home-auto':['home','#2F80ED'],hteaser:['home','#2F80ED'],excel:['chart','#047567'],pricing:['tag','#0B2033'],faq:['d'],contact:['d']};
- for(const id in KM){const k=document.querySelector('#'+id+' .kick');if(!k)continue;const m=KM[id];k.insertAdjacentHTML('afterbegin',m[0]==='d'?DL(m[1]):K(m[0],m[1]))}
+{const KM={tour:['cam','#E6455C'],apps:['dots','#7B61FF'],solutions:['box','#047567'],flow:['bolt','#047567'],trust:['lock','#0E7C3A'],industries:['dots','#0B2033'],mobile:['phone','#0B2033'],attendance:['finger','#047567'],pakistan:['shield','#0E7C3A'],'home-auto':['home','#2F80ED'],hteaser:['home','#2F80ED'],excel:['chart','#047567'],pricing:['tag','#0B2033'],faq:['chat','#2F80ED'],contact:['mail','#047567']};
+ for(const id in KM){const k=document.querySelector('#'+id+' .kick');if(!k)continue;const m=KM[id];k.insertAdjacentHTML('afterbegin',K(m[0],m[1]))}
  const sk=document.querySelector('#hsteps .kick');if(sk)sk.insertAdjacentHTML('afterbegin',K('cal','#2F80ED'));
  document.querySelectorAll('.flowb,.ctaband').forEach(e=>e.insertAdjacentHTML('beforeend',`<img class="wm" src="${document.querySelector('footer .mark img').src}" alt="" aria-hidden="true">`))}
 $('strip').innerHTML+=inds.map(d=>`<a href="/ur/#sec-${d.k}">${I(d.ic)}${d.n}</a>`).join('');

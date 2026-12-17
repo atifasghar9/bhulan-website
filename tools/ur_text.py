@@ -31,6 +31,15 @@ UR = {
 'Industry solutions ready': 'کاروباروں کے لیے تیار',
 'Ways to mark attendance': 'حاضری لگانے کے طریقے',
 'Web, iPhone and Android': 'ویب، iPhone اور Android',
+# product tour list
+'Students, fees and attendance': 'طلبہ، فیس اور حاضری',
+'Flocks, feed, eggs and FCR': 'مرغیاں، فیڈ، انڈے اور FCR',
+'Shop and POS': 'دکان اور POS',
+'Scan, sell and track stock': 'اسکین کریں، بیچیں اور اسٹاک دیکھیں',
+'Construction site': 'تعمیراتی سائٹ',
+'Site attendance and project costs': 'سائٹ کی حاضری اور منصوبے کی لاگت',
+'Web and phone': 'ویب اور فون',
+'The same data on every screen': 'ہر اسکرین پر ایک ہی ڈیٹا',
 # app grid
 'All apps': 'تمام ایپس',
 'One login. Every app your business needs.': 'ایک لاگ اِن۔ آپ کے کاروبار کی ہر ایپ۔',

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="site-version" content="2026-12-11-excel-pricing-home">
+<meta name="site-version" content="2026-12-17-polish-icons-frames">
 <!--HEAD-->
 <title>تنخواہ پر ٹیکس کیلکولیٹر پاکستان 2026-27 | Bhulan ERP</title>
 <meta name="description" content="ٹیکس سال 2027 (جولائی 2026 سے جون 2027) کے نئے FBR سلیبز سے اپنی تنخواہ پر ٹیکس معلوم کریں: ماہانہ ٹیکس، سالانہ ٹیکس اور ہاتھ میں آنے والی تنخواہ۔">
@@ -493,6 +493,35 @@ html[dir=rtl] .waf{right:auto;left:20px}
 html:not([data-page=home]) #home-auto{display:none}
 html[data-page=home] #home-view main section:not(#home-auto):not(#contact),html[data-page=home] #inav{display:none}
 html[data-page=home] #home-auto{padding-top:clamp(28px,3vw,44px)}
+
+/* polish 17 Dec: device frames, small icons, tighter hero */
+.hlogo img{width:min(300px,70%)}
+.tourg{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:clamp(24px,4vw,48px);align-items:center;max-width:1080px;margin:0 auto}
+.tl{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tl li{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;box-shadow:0 2px 6px #0B20330a}
+.tl li b{display:block;font-size:15px}.tl li span{display:block;color:var(--soft);font-size:13px}
+.tl .kl{flex:none}
+.laptop{position:relative;max-width:760px;margin:0 auto 0;padding:0 5%}
+.laptop .lscr{background:#0F1E2A;border:1px solid #26394A;border-radius:16px 16px 4px 4px;padding:16px 12px 14px;box-shadow:0 30px 60px -28px #0B203380;position:relative}
+.laptop .lscr::before{content:'';position:absolute;top:6px;left:50%;width:5px;height:5px;margin-left:-2px;border-radius:50%;background:#3A5163}
+.laptop .lscr>.win{border:0;border-radius:4px;box-shadow:none}
+.laptop .lbase{height:12px;margin:0 -5%;background:linear-gradient(#E3E7EA,#A9B3BA);border-radius:2px 2px 14px 14px;position:relative;box-shadow:0 14px 24px -14px #0B203366}
+.laptop .lbase::before{content:'';position:absolute;left:50%;top:0;width:18%;transform:translateX(-50%);height:5px;background:#97A2AA;border-radius:0 0 8px 8px}
+.laptop.sm{max-width:560px}
+.laptop.sm .lscr{padding:12px 9px 10px;border-radius:12px 12px 3px 3px}
+.laptop.sm .lscr::before{top:4px}
+.laptop.sm .lbase{height:9px}
+.stats div{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px;align-items:center}
+.stats .si{grid-row:span 2;width:44px;height:44px;border-radius:12px;background:#047567;color:#fff;display:grid;place-items:center}
+.stats .si .ic{width:22px;height:22px;stroke:#fff;margin:0}
+.applist .ai{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:10px;background:#E4F3EF;color:#047567;margin-bottom:8px}
+.applist .ai .ic{width:18px;height:18px;stroke:#047567;margin:0}
+.vs b{display:flex;align-items:center;gap:8px}.vs b .ic{stroke:#047567;flex:none;width:16px;height:16px;margin:0}
+.faq summary{justify-content:flex-start;align-items:center;gap:10px}.faq summary::after{margin-left:auto}
+.faq summary::before{content:'?';flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:#E4F3EF;color:#047567;font:700 13px Inter,sans-serif}
+@media(prefers-color-scheme:dark){.tl li{background:#122434;border-color:#22394C}.applist .ai,.faq summary::before{background:#17324A;color:#3EC4A0}.applist .ai .ic,.vs b .ic{stroke:#3EC4A0}}
+@media(max-width:900px){.tourg{grid-template-columns:minmax(0,1fr)}.tl{grid-template-columns:repeat(2,minmax(0,1fr))}.tourg .laptop{order:-1}}
+@media(max-width:600px){.tl{gap:8px}.tl li{padding:9px 10px;gap:9px}.tl li b{font-size:14px}.tl li span{display:none}.tl li:last-child{grid-column:1/-1}.hlogo img{width:min(220px,64%)}.laptop{padding:0 3%}.laptop .lbase{margin:0 -3%}.laptop .lscr{padding:10px 6px 8px}}
 </style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400;600;700&display=swap">
 <style>
